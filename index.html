@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trevy: free offline hiking map and tracker</title>
+<meta name="description" content="Plan along marked trails, record your hike and find your way back, with whole countries saved on your phone. Free, with no account and no ads.">
+<link rel="canonical" href="https://trevy.dev/">
+<meta name="theme-color" content="#2E4A39">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://trevy.dev/">
+<meta property="og:title" content="Trevy. Find your own way.">
+<meta property="og:description" content="A free hiking map and tracker that works without signal, an account or ads.">
+<meta property="og:image" content="https://trevy.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/Barlow-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero" id="top">
+  <div class="topo" aria-hidden="true"></div>
+
+  <nav class="nav wrap" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Trevy, top of page">
+      <svg viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <span>trevy</span>
+    </a>
+    <div class="links">
+      <a href="#route">Features</a>
+      <a href="#offline">Offline</a>
+      <a href="#questions">Questions</a>
+    </div>
+  </nav>
+
+  <div class="wrap hero-grid">
+    <div class="pitch">
+      <h1>Find your own way.</h1>
+      <p>Trevy is a hiking map and tracker that keeps working where your signal doesn’t. It is free, all of it.</p>
+      <a class="stripe" data-get href="#get">Coming soon to Android</a>
+    </div>
+    <div class="phones">
+      <figure class="phone back"><img src="assets/record.webp" width="720" height="1452" alt="Trevy recording a hike on a topographic map with coloured trails"></figure>
+      <figure class="phone front"><img src="assets/round-trip.webp" width="720" height="1609" alt="A 10.5 km round trip planned in Trevy: 3 h 45 min, 428 m up and 428 m down" fetchpriority="high"></figure>
+    </div>
+  </div>
+
+  <svg class="ridge" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0,300 L0,252 L150,205 L470,20 L650,160 L818,72 L1170,250 L1440,215 L1440,300Z"/></svg>
+</header>
+
+<main id="main">
+  <div class="hike">
+    <svg class="trail" aria-hidden="true"><path class="bed"/><path class="walked"/></svg>
+
+    <section class="free wrap">
+      <h2>Nothing to sign.<br>Nothing to pay.</h2>
+      <i class="wp" aria-hidden="true"></i>
+      <ul>
+        <li>No account</li>
+        <li>No ads</li>
+        <li>No paid tier</li>
+        <li>No Trevy server that sees your hikes</li>
+      </ul>
+    </section>
+
+    <section class="route wrap" id="route" aria-label="Features">
+      <article class="stop">
+        <div class="words">
+          <h2>Touch the map. The trail follows.</h2>
+          <p>Tap two points and Trevy joins them along marked trails, right on your phone. Drag a point to change your mind. Mark a closed forest once and every route goes around it.</p>
+          <p>No plan at all? Ask for a round trip, and if you don’t like it, ask for another one.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#0057D9" d="M6 21h48v18H6z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="assets/plan.webp" width="720" height="1528" alt="Planning a 2.1 km route in Trevy, with distance, time, ascent and descent"></figure></div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>A recording that refuses to quit.</h2>
+          <p>Lose the signal, swipe the app away, let it crash. Everything up to that moment is already written down, and one tap carries on with the same hike.</p>
+          <p>Add photos as you go. They stay with the track, on your phone.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#D8232A" d="M22 6h16v16h16v16H38v16H22V38H6V22h16z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="assets/resume.webp" width="720" height="1609" alt="Trevy offering to resume: your last recording was interrupted, everything up to that moment is safe"></figure></div>
+      </article>
+
+      <article class="stop">
+        <div class="words">
+          <h2>Look at the view, not the phone.</h2>
+          <p>Trevy says each turn aloud and names the trail you turn onto. It shows the climbs still ahead, and tells you when you have left the route.</p>
+          <p>Had enough? “Way back” leads you home along the way you came.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#F2B200" d="M30 8l24 44H6z"/></svg>
+        <div class="show">
+          <blockquote class="spoken">
+            <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M54 70V40q0-12-12-12H16M32 10L14 28l18 18"/></svg>
+            <p>“In 200 metres, turn left, onto the <b>blue</b> trail.”</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>Meet the hill before you climb it.</h2>
+          <p>Slide along the elevation profile and see how steep it gets, what is underfoot and how hard the hardest part is.</p>
+          <p>Hiking times use your own walking speed, so they are about you and not about the person who painted the signpost.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><circle cx="30" cy="30" r="20" fill="#0B8A3E"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="assets/trip.webp" width="720" height="1609" alt="A finished hike in Trevy with its elevation profile and steep parts marked"></figure></div>
+      </article>
+    </section>
+  </div>
+
+  <section class="offline" id="offline">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2>Pack a whole country.</h2>
+      <p class="lead">Choose a country or region anywhere in the world and download it over Wi-Fi. Then turn on airplane mode. This is what still works:</p>
+      <ul class="works">
+        <li>Map</li><li>Terrain</li><li>Trails</li><li>Search</li><li>Routing</li><li>Guidance</li>
+      </ul>
+      <p class="aside">Heading somewhere small? Save just the area on your screen. And one switch keeps Trevy off mobile data altogether.</p>
+    </div>
+  </section>
+
+  <section class="marks">
+    <div class="wrap">
+      <h2>The mark on the tree is the mark on your map.</h2>
+      <p class="lead">Trevy draws trail marks as they are painted, from the plain blue bar to the pilgrim’s shell. Where a sign isn’t known, it shows none rather than make one up.</p>
+      <div class="signs" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="more wrap">
+    <h2>Also in the pack</h2>
+    <dl>
+      <div><dt>Sunlight and Night</dt><dd>One map for the glare at noon, one in true black for OLED screens.</dd></div>
+      <div><dt>Search</dt><dd>Peaks, villages, springs, huts and coordinates.</dd></div>
+      <div><dt>GPX in and out</dt><dd>Open a file straight from another app, or share your own.</dd></div>
+      <div><dt>My trips</dt><dd>Folders, notes, photos and saved places.</dd></div>
+      <div><dt>Measure</dt><dd>Tap out any distance or area on the map.</dd></div>
+      <div><dt>Miles or kilometres</dt><dd>Feet or metres too, down to the contour lines.</dd></div>
+    </dl>
+  </section>
+
+  <section class="langs" aria-label="Trevy speaks 22 languages">
+    <p class="wrap">“Start hike”, in all 22 languages Trevy speaks</p>
+    <div class="belt" aria-hidden="true"><div class="run"></div></div>
+  </section>
+
+  <section class="questions wrap" id="questions">
+    <h2>Before you set off</h2>
+    <div>
+      <details><summary>What is the catch?</summary><p>There isn’t one. Trevy has no ads, no paid tier and no account. The maps are made from open data, mostly OpenStreetMap, and the work of finding routes is done by your phone.</p></details>
+      <details><summary>Where do my hikes go?</summary><p>Nowhere. Recordings, photos and notes are kept on your phone until you share them. Trevy goes online for map data, and for worldwide search when you ask for it.</p></details>
+      <details><summary>Does it work where I hike?</summary><p>The map covers the world. How many trails and marks you see depends on what volunteers have added to OpenStreetMap in your area.</p></details>
+      <details><summary>Is there an iPhone version?</summary><p>Not yet. Trevy is being made for Android first.</p></details>
+    </div>
+  </section>
+
+  <section class="get" id="get">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <svg class="mark" viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <h2>The trail starts here.</h2>
+      <p data-note>Trevy for Android is almost ready. The download will be on this page.</p>
+      <a class="stripe" data-get data-final hidden href="#get">Coming soon to Android</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Map data in the screenshots © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. The contour lines on this page are the real slopes of Dobogókő, Hungary, from <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>. Set in <a href="assets/OFL.txt">Barlow</a>.</p>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

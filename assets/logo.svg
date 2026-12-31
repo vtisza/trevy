@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Trevy">
+  <rect width="240" height="240" rx="52" fill="#2E4A39"/>
+  <g fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#FFFFFF" d="M38,149 L92,75 L122,117 L150,91 L202,149"/>
+    <path stroke="#BFDA99" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/>
+  </g>
+</svg>
