@@ -2,6 +2,88 @@
 // downloaded. Every button on the page then changes to "Get Trevy for Android".
 const DOWNLOAD_URL = '';
 
+const MEASUREMENT_ID = 'G-BD3MRBBJH2';
+const consentKey = 'trevy-analytics-consent';
+const disableAnalytics = `ga-disable-${MEASUREMENT_ID}`;
+const consent = document.querySelector('#cookie-consent');
+const settings = document.querySelector('.cookie-settings');
+let analyticsLoaded = false;
+let openedFromSettings = false;
+
+function readConsent() {
+  try {
+    return localStorage.getItem(consentKey);
+  } catch {
+    return null;
+  }
+}
+
+function applyConsent(choice) {
+  const accepted = choice === 'accepted';
+  window[disableAnalytics] = !accepted;
+  if (!accepted) {
+    const streamCookie = `_ga_${MEASUREMENT_ID.slice(2)}`;
+    for (const name of ['_ga', streamCookie]) {
+      document.cookie = `${name}=; Max-Age=0; Path=/`;
+      document.cookie = `${name}=; Max-Age=0; Path=/; Domain=trevy.dev`;
+    }
+    return;
+  }
+
+  if (analyticsLoaded) return;
+  analyticsLoaded = true;
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+  });
+  gtag('js', new Date());
+  gtag('config', MEASUREMENT_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = `https://www.googletagmanager.com/gtag/js?id=${MEASUREMENT_ID}`;
+  document.head.append(tag);
+}
+
+function showConsent(show) {
+  consent.hidden = !show;
+  settings.setAttribute('aria-expanded', String(show));
+}
+
+function saveConsent(choice) {
+  try {
+    localStorage.setItem(consentKey, choice);
+  } catch {
+    // The choice still applies on this page when storage is unavailable.
+  }
+  applyConsent(choice);
+  showConsent(false);
+  if (openedFromSettings) settings.focus();
+  openedFromSettings = false;
+}
+
+settings.hidden = false;
+const savedConsent = readConsent();
+applyConsent(savedConsent);
+showConsent(savedConsent !== 'accepted' && savedConsent !== 'declined');
+settings.addEventListener('click', () => {
+  openedFromSettings = true;
+  showConsent(true);
+  consent.querySelector('h2').focus({ preventScroll: true });
+});
+consent.querySelector('.cookie-decline').addEventListener('click', () => saveConsent('declined'));
+consent.querySelector('.cookie-accept').addEventListener('click', () => saveConsent('accepted'));
+addEventListener('storage', (event) => {
+  if (event.key !== consentKey && event.key !== null) return;
+  const choice = readConsent();
+  applyConsent(choice);
+  showConsent(choice !== 'accepted' && choice !== 'declined');
+});
+
 if (DOWNLOAD_URL) {
   for (const a of document.querySelectorAll('[data-get]')) {
     a.href = DOWNLOAD_URL;

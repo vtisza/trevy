@@ -135,6 +135,43 @@ details p { padding: 0 48px 26px 0; color: var(--soft); max-width: 38em; }
 
 footer { padding-block: 36px 48px; font-size: .95rem; color: var(--soft); }
 
+.cookie-settings {
+  margin-top: 8px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.cookie-consent {
+  position: fixed;
+  z-index: 8;
+  inset-inline-end: max(12px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  width: min(390px, calc(100% - 24px));
+  max-height: calc(100% - 24px);
+  overflow: auto;
+  isolation: isolate;
+  padding: clamp(16px, 5vw, 24px);
+  border-top: 4px solid var(--lime);
+  border-radius: 18px;
+  background: var(--deep);
+  color: #fff;
+  box-shadow: 0 14px 36px #111a144d;
+}
+.cookie-consent .topo { z-index: -1; opacity: .24; mask: linear-gradient(250deg, #000, transparent 70%); }
+.cookie-consent h2 { font-size: 1.65rem; }
+.cookie-consent p { margin-top: 8px; color: #e6eee6; font-size: 1rem; line-height: 1.45; }
+.cookie-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 17px; }
+.cookie-actions button { min-height: 46px; padding: 8px 14px; font: 700 1rem/1.2 Barlow, system-ui, sans-serif; cursor: pointer; }
+.cookie-decline { border: 1px solid #aebfb2; border-radius: 12px; background: transparent; color: #fff; }
+.cookie-decline:hover { background: var(--forest); }
+.cookie-accept { flex: 1; border: 1px solid transparent; box-shadow: 0 4px 12px #111a1433; }
+.cookie-consent :focus-visible { outline-color: #fff; }
+
 /* The logo's own drawing order: ridge first, then what stands before it. */
 @media (prefers-reduced-motion: no-preference) {
   .brand path { stroke-dasharray: 300; animation: draw 1s cubic-bezier(.65, 0, .35, 1) backwards; }
