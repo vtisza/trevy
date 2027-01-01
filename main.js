@@ -1,5 +1,6 @@
 // Put the link to the app here (Play Store page or APK) once it can be
-// downloaded. Every button on the page then changes to "Get Trevy for Android".
+// downloaded. Every button on the page then changes to "Get Trevy for Android",
+// in the language of the page.
 const DOWNLOAD_URL = '';
 
 const MEASUREMENT_ID = 'G-BD3MRBBJH2';
@@ -87,11 +88,32 @@ addEventListener('storage', (event) => {
 if (DOWNLOAD_URL) {
   for (const a of document.querySelectorAll('[data-get]')) {
     a.href = DOWNLOAD_URL;
-    a.textContent = 'Get Trevy for Android';
+    a.textContent = a.dataset.get;
     a.hidden = false;
   }
-  document.querySelector('[data-note]').textContent = 'Free for Android. No account needed.';
+  const note = document.querySelector('[data-note]');
+  note.textContent = note.dataset.note;
 }
+
+// Languages: offer the reader's own, as the app would pick it, unless this is it.
+const pick = document.querySelector('.pick');
+const own = navigator.languages.map((l) => pick.querySelector(`[hreflang="${l.split('-')[0].toLowerCase()}"]`)).find(Boolean);
+if (own?.dataset.offer) {
+  const offer = document.querySelector('.offer');
+  offer.href = own.href;
+  offer.lang = own.lang;
+  offer.dir = 'auto';
+  offer.textContent = own.dataset.offer;
+  offer.hidden = false;
+}
+addEventListener('click', (event) => {
+  if (!pick.contains(event.target)) pick.open = false;
+});
+pick.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || !pick.open) return;
+  pick.open = false;
+  pick.querySelector('summary').focus();
+});
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 

@@ -1,0 +1,246 @@
+<!doctype html>
+<!-- Built by site/build.py from site/template.html. Do not edit here. -->
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trevy：免费的离线徒步地图与轨迹记录</title>
+<meta name="description" content="沿有标记的步道规划路线，记录徒步，并找到返程的路，整个国家的地图都能存在手机里。免费，无需账号，没有广告。">
+<link rel="canonical" href="https://trevy.dev/zh/">
+<link rel="alternate" hreflang="id" href="https://trevy.dev/id/">
+<link rel="alternate" hreflang="cs" href="https://trevy.dev/cs/">
+<link rel="alternate" hreflang="de" href="https://trevy.dev/de/">
+<link rel="alternate" hreflang="en" href="https://trevy.dev/">
+<link rel="alternate" hreflang="es" href="https://trevy.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://trevy.dev/fr/">
+<link rel="alternate" hreflang="it" href="https://trevy.dev/it/">
+<link rel="alternate" hreflang="hu" href="https://trevy.dev/hu/">
+<link rel="alternate" hreflang="nl" href="https://trevy.dev/nl/">
+<link rel="alternate" hreflang="pl" href="https://trevy.dev/pl/">
+<link rel="alternate" hreflang="pt" href="https://trevy.dev/pt/">
+<link rel="alternate" hreflang="ro" href="https://trevy.dev/ro/">
+<link rel="alternate" hreflang="sv" href="https://trevy.dev/sv/">
+<link rel="alternate" hreflang="tr" href="https://trevy.dev/tr/">
+<link rel="alternate" hreflang="el" href="https://trevy.dev/el/">
+<link rel="alternate" hreflang="ru" href="https://trevy.dev/ru/">
+<link rel="alternate" hreflang="uk" href="https://trevy.dev/uk/">
+<link rel="alternate" hreflang="ar" href="https://trevy.dev/ar/">
+<link rel="alternate" hreflang="hi" href="https://trevy.dev/hi/">
+<link rel="alternate" hreflang="zh" href="https://trevy.dev/zh/">
+<link rel="alternate" hreflang="ja" href="https://trevy.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://trevy.dev/ko/">
+<link rel="alternate" hreflang="x-default" href="https://trevy.dev/">
+<meta name="theme-color" content="#2E4A39">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://trevy.dev/zh/">
+<meta property="og:title" content="Trevy，走自己的路。">
+<meta property="og:description" content="一款免费的徒步地图与轨迹记录应用，无需信号、账号，也没有广告。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://trevy.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/Barlow-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="hero" id="top">
+  <div class="topo" aria-hidden="true"></div>
+  <a class="offer" hidden></a>
+
+  <nav class="nav wrap" aria-label="主菜单">
+    <a class="brand" href="#top" aria-label="Trevy，返回页首">
+      <svg viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <span>trevy</span>
+    </a>
+    <div class="links">
+      <a href="#route">功能</a>
+      <a href="#offline">离线</a>
+      <a href="#questions">常见问题</a>
+      <details class="pick">
+        <summary aria-label="语言: 中文"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>中文</summary>
+        <ul>
+          <li><a href="../id/" lang="id" hreflang="id" data-offer="Halaman ini juga tersedia dalam bahasa Indonesia">Bahasa Indonesia</a></li>
+          <li><a href="../cs/" lang="cs" hreflang="cs" data-offer="Tato stránka je i v češtině">Čeština</a></li>
+          <li><a href="../de/" lang="de" hreflang="de" data-offer="Diese Seite gibt es auch auf Deutsch">Deutsch</a></li>
+          <li><a href="../" lang="en" hreflang="en" data-offer="This page is also in English">English</a></li>
+          <li><a href="../es/" lang="es" hreflang="es" data-offer="Esta página también está en español">Español</a></li>
+          <li><a href="../fr/" lang="fr" hreflang="fr" data-offer="Cette page existe aussi en français">Français</a></li>
+          <li><a href="../it/" lang="it" hreflang="it" data-offer="Questa pagina è disponibile anche in italiano">Italiano</a></li>
+          <li><a href="../hu/" lang="hu" hreflang="hu" data-offer="Ez az oldal magyarul is elérhető">Magyar</a></li>
+          <li><a href="../nl/" lang="nl" hreflang="nl" data-offer="Deze pagina is er ook in het Nederlands">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" hreflang="pl" data-offer="Ta strona jest też po polsku">Polski</a></li>
+          <li><a href="../pt/" lang="pt-PT" hreflang="pt" data-offer="Esta página também está em português">Português</a></li>
+          <li><a href="../ro/" lang="ro" hreflang="ro" data-offer="Pagina este disponibilă și în română">Română</a></li>
+          <li><a href="../sv/" lang="sv" hreflang="sv" data-offer="Den här sidan finns även på svenska">Svenska</a></li>
+          <li><a href="../tr/" lang="tr" hreflang="tr" data-offer="Bu sayfanın Türkçesi de var">Türkçe</a></li>
+          <li><a href="../el/" lang="el" hreflang="el" data-offer="Αυτή η σελίδα υπάρχει και στα ελληνικά">Ελληνικά</a></li>
+          <li><a href="../ru/" lang="ru" hreflang="ru" data-offer="Эта страница есть и на русском">Русский</a></li>
+          <li><a href="../uk/" lang="uk" hreflang="uk" data-offer="Ця сторінка є також українською">Українська</a></li>
+          <li><a href="../ar/" lang="ar" hreflang="ar" data-offer="هذه الصفحة متاحة أيضًا بالعربية">العربية</a></li>
+          <li><a href="../hi/" lang="hi" hreflang="hi" data-offer="यह पेज हिन्दी में भी उपलब्ध है">हिन्दी</a></li>
+          <li><a href="../zh/" lang="zh-Hans" hreflang="zh" aria-current="page">中文</a></li>
+          <li><a href="../ja/" lang="ja" hreflang="ja" data-offer="このページは日本語でもご覧いただけます">日本語</a></li>
+          <li><a href="../ko/" lang="ko" hreflang="ko" data-offer="이 페이지는 한국어로도 볼 수 있습니다">한국어</a></li>
+        </ul>
+      </details>
+    </div>
+  </nav>
+
+  <div class="wrap hero-grid">
+    <div class="pitch">
+      <h1>走自己的路。</h1>
+      <p>Trevy 是一款徒步地图与轨迹记录应用，在没有信号的地方照样能用。完全免费，没有例外。</p>
+      <a class="stripe" data-get="获取 Android 版 Trevy" href="#get">Android 版即将推出</a>
+    </div>
+    <div class="phones">
+      <figure class="phone back"><img src="../assets/record.webp" width="720" height="1452" alt="Trevy 正在带有彩色步道的地形图上记录徒步"></figure>
+      <figure class="phone front"><img src="../assets/round-trip.webp" width="720" height="1609" alt="在 Trevy 中规划的 10.5 公里环线：3 小时 45 分钟，上升 428 米，下降 428 米" fetchpriority="high"></figure>
+    </div>
+  </div>
+
+  <svg class="ridge" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0,300 L0,252 L150,205 L470,20 L650,160 L818,72 L1170,250 L1440,215 L1440,300Z"/></svg>
+</header>
+
+<main id="main">
+  <div class="hike">
+    <svg class="trail" aria-hidden="true"><path class="bed"/><path class="walked"/></svg>
+
+    <section class="free wrap">
+      <h2>不用注册。<br>不用付费。</h2>
+      <i class="wp" aria-hidden="true"></i>
+      <ul>
+        <li>没有账号</li>
+        <li>没有广告</li>
+        <li>没有付费版</li>
+        <li>没有能看到你行程的 Trevy 服务器</li>
+      </ul>
+    </section>
+
+    <section class="route wrap" id="route" aria-label="功能">
+      <article class="stop">
+        <div class="words">
+          <h2>轻点地图，步道自来。</h2>
+          <p>点两个位置，Trevy 就会沿有标记的步道把它们连起来，全部在你的手机上完成。改主意了，拖动一个点就行。封闭的林区只需标记一次，之后每条路线都会绕开它。</p>
+          <p>完全没有计划？让它推荐一条环线，不喜欢就换一条。</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#0057D9" d="M6 21h48v18H6z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/plan.webp" width="720" height="1528" alt="在 Trevy 中规划 2.1 公里的路线，显示距离、时间、上升和下降"></figure></div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>不会轻易中断的记录。</h2>
+          <p>信号没了、应用被划掉了，甚至崩溃了，在那之前的一切都已写入手机，轻点一下就能继续同一次徒步。</p>
+          <p>边走边拍。照片会和轨迹一起留在你的手机上。</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#D8232A" d="M22 6h16v16h16v16H38v16H22V38H6V22h16z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/resume.webp" width="720" height="1609" alt="Trevy 提示继续：上次记录被中断，中断之前的内容均已保留"></figure></div>
+      </article>
+
+      <article class="stop">
+        <div class="words">
+          <h2>看风景，别看手机。</h2>
+          <p>Trevy 会读出每个转弯，并告诉你要转入哪条步道。它会显示前方还有哪些爬升，并在你偏离路线时提醒你。</p>
+          <p>走够了？“返程”会带你沿来时的路回去。</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#F2B200" d="M30 8l24 44H6z"/></svg>
+        <div class="show">
+          <blockquote class="spoken">
+            <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M54 70V40q0-12-12-12H16M32 10L14 28l18 18"/></svg>
+            <p>“前方 200 米左转，进入<b>蓝色</b>步道。”</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>上山之前，先认识这座山。</h2>
+          <p>在海拔剖面图上滑动，看看坡有多陡、脚下是什么路面、最难的一段有多难。</p>
+          <p>徒步时间按你自己的步行速度计算，说的是你，而不是写路牌的那个人。</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><circle cx="30" cy="30" r="20" fill="#0B8A3E"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/trip.webp" width="720" height="1609" alt="Trevy 中一次已完成的徒步，带有海拔剖面图和陡坡标记"></figure></div>
+      </article>
+    </section>
+  </div>
+
+  <section class="offline" id="offline">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2>把整个国家装进背包。</h2>
+      <p class="lead">选择世界上任何一个国家或地区，通过 Wi-Fi 下载，然后打开飞行模式。这些功能照常可用：</p>
+      <ul class="works">
+        <li>地图</li><li>地形</li><li>步道</li><li>搜索</li><li>路线规划</li><li>导航</li>
+      </ul>
+      <p class="aside">只去一个小地方？保存屏幕上的区域就够了。还有一个开关，能让 Trevy 完全不使用移动数据。</p>
+    </div>
+  </section>
+
+  <section class="marks">
+    <div class="wrap">
+      <h2>树上的标记，就是地图上的标记。</h2>
+      <p class="lead">Trevy 按步道标记的实际画法来绘制，从简单的蓝色横条到朝圣者的贝壳。如果某个标记未知，它宁可不显示，也不会编造。</p>
+      <div class="signs" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="more wrap">
+    <h2>背包里还有</h2>
+    <dl>
+      <div><dt>日光与夜间</dt><dd>一张地图应对正午强光，另一张为 OLED 屏幕采用纯黑。</dd></div>
+      <div><dt>搜索</dt><dd>山峰、村庄、泉水、山屋和坐标。</dd></div>
+      <div><dt>GPX 导入与导出</dt><dd>直接从其他应用打开文件，或分享你自己的文件。</dd></div>
+      <div><dt>我的行程</dt><dd>文件夹、备注、照片和已保存的地点。</dd></div>
+      <div><dt>测量</dt><dd>在地图上测量任意距离或面积。</dd></div>
+      <div><dt>英里或公里</dt><dd>也可选英尺或米，连等高线也会随之改变。</dd></div>
+    </dl>
+  </section>
+
+  <section class="langs" aria-label="Trevy 支持 22 种语言">
+    <p class="wrap">“开始徒步”，用 Trevy 支持的全部 22 种语言来说</p>
+    <div class="belt" aria-hidden="true"><div class="run"></div></div>
+  </section>
+
+  <section class="questions wrap" id="questions">
+    <h2>出发之前</h2>
+    <div>
+      <details><summary>真的没有套路吗？</summary><p>没有。Trevy 没有广告、没有付费版，也不需要账号。地图由开放数据制作，主要来自 OpenStreetMap，路线则由你的手机来计算。</p></details>
+      <details><summary>我的徒步记录会去哪里？</summary><p>哪里也不去。在你分享之前，记录、照片和备注都只保存在你的手机上。Trevy 联网是为了获取地图数据，以及在你需要时进行全球搜索。</p></details>
+      <details><summary>在我徒步的地方能用吗？</summary><p>地图覆盖全世界。能看到多少步道和标记，取决于志愿者在你所在的地区为 OpenStreetMap 添加了多少内容。</p></details>
+      <details><summary>有 iPhone 版吗？</summary><p>还没有。Trevy 先开发 Android 版。</p></details>
+    </div>
+  </section>
+
+  <section class="get" id="get">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <svg class="mark" viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <h2>步道从这里开始。</h2>
+      <p data-note="Android 版免费，无需账号。">Android 版 Trevy 即将完成，届时可在本页下载。</p>
+      <a class="stripe" data-get="获取 Android 版 Trevy" data-final hidden href="#get">Android 版即将推出</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>截图中的地图数据 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap 贡献者</a>。本页的等高线是匈牙利 Dobogókő 的真实山坡，数据来自 <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>。字体：<a href="../assets/OFL.txt">Barlow</a>。</p>
+  <button class="cookie-settings" type="button" aria-controls="cookie-consent" aria-expanded="false" hidden>Cookie 设置</button>
+</footer>
+
+<section class="cookie-consent" id="cookie-consent" aria-labelledby="cookie-title" hidden>
+  <div class="topo" aria-hidden="true"></div>
+  <h2 id="cookie-title" tabindex="-1">分析 Cookie</h2>
+  <p>在你允许的情况下，我们会使用 Google Analytics Cookie，了解人们如何找到和使用本网站。你可以随时在“Cookie 设置”中更改选择。</p>
+  <div class="cookie-actions">
+    <button class="cookie-decline" type="button">拒绝</button>
+    <button class="stripe cookie-accept" type="button">接受分析</button>
+  </div>
+</section>
+<script src="../main.js"></script>
+</body>
+</html>

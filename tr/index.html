@@ -1,0 +1,246 @@
+<!doctype html>
+<!-- Built by site/build.py from site/template.html. Do not edit here. -->
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trevy: ücretsiz çevrimdışı yürüyüş haritası ve kaydı</title>
+<meta name="description" content="İşaretli patikalarda rota planla, yürüyüşünü kaydet ve dönüş yolunu bul; koca ülkeler telefonunda kayıtlı olsun. Ücretsiz, hesapsız ve reklamsız.">
+<link rel="canonical" href="https://trevy.dev/tr/">
+<link rel="alternate" hreflang="id" href="https://trevy.dev/id/">
+<link rel="alternate" hreflang="cs" href="https://trevy.dev/cs/">
+<link rel="alternate" hreflang="de" href="https://trevy.dev/de/">
+<link rel="alternate" hreflang="en" href="https://trevy.dev/">
+<link rel="alternate" hreflang="es" href="https://trevy.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://trevy.dev/fr/">
+<link rel="alternate" hreflang="it" href="https://trevy.dev/it/">
+<link rel="alternate" hreflang="hu" href="https://trevy.dev/hu/">
+<link rel="alternate" hreflang="nl" href="https://trevy.dev/nl/">
+<link rel="alternate" hreflang="pl" href="https://trevy.dev/pl/">
+<link rel="alternate" hreflang="pt" href="https://trevy.dev/pt/">
+<link rel="alternate" hreflang="ro" href="https://trevy.dev/ro/">
+<link rel="alternate" hreflang="sv" href="https://trevy.dev/sv/">
+<link rel="alternate" hreflang="tr" href="https://trevy.dev/tr/">
+<link rel="alternate" hreflang="el" href="https://trevy.dev/el/">
+<link rel="alternate" hreflang="ru" href="https://trevy.dev/ru/">
+<link rel="alternate" hreflang="uk" href="https://trevy.dev/uk/">
+<link rel="alternate" hreflang="ar" href="https://trevy.dev/ar/">
+<link rel="alternate" hreflang="hi" href="https://trevy.dev/hi/">
+<link rel="alternate" hreflang="zh" href="https://trevy.dev/zh/">
+<link rel="alternate" hreflang="ja" href="https://trevy.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://trevy.dev/ko/">
+<link rel="alternate" hreflang="x-default" href="https://trevy.dev/">
+<meta name="theme-color" content="#2E4A39">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://trevy.dev/tr/">
+<meta property="og:title" content="Trevy. Kendi yolunu bul.">
+<meta property="og:description" content="Sinyal, hesap veya reklam olmadan çalışan ücretsiz yürüyüş haritası ve kaydı.">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:image" content="https://trevy.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/Barlow-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+
+<header class="hero" id="top">
+  <div class="topo" aria-hidden="true"></div>
+  <a class="offer" hidden></a>
+
+  <nav class="nav wrap" aria-label="Ana menü">
+    <a class="brand" href="#top" aria-label="Trevy, sayfanın başı">
+      <svg viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <span>trevy</span>
+    </a>
+    <div class="links">
+      <a href="#route">Özellikler</a>
+      <a href="#offline">Çevrimdışı</a>
+      <a href="#questions">Sorular</a>
+      <details class="pick">
+        <summary aria-label="Dil: Türkçe"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>Türkçe</summary>
+        <ul>
+          <li><a href="../id/" lang="id" hreflang="id" data-offer="Halaman ini juga tersedia dalam bahasa Indonesia">Bahasa Indonesia</a></li>
+          <li><a href="../cs/" lang="cs" hreflang="cs" data-offer="Tato stránka je i v češtině">Čeština</a></li>
+          <li><a href="../de/" lang="de" hreflang="de" data-offer="Diese Seite gibt es auch auf Deutsch">Deutsch</a></li>
+          <li><a href="../" lang="en" hreflang="en" data-offer="This page is also in English">English</a></li>
+          <li><a href="../es/" lang="es" hreflang="es" data-offer="Esta página también está en español">Español</a></li>
+          <li><a href="../fr/" lang="fr" hreflang="fr" data-offer="Cette page existe aussi en français">Français</a></li>
+          <li><a href="../it/" lang="it" hreflang="it" data-offer="Questa pagina è disponibile anche in italiano">Italiano</a></li>
+          <li><a href="../hu/" lang="hu" hreflang="hu" data-offer="Ez az oldal magyarul is elérhető">Magyar</a></li>
+          <li><a href="../nl/" lang="nl" hreflang="nl" data-offer="Deze pagina is er ook in het Nederlands">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" hreflang="pl" data-offer="Ta strona jest też po polsku">Polski</a></li>
+          <li><a href="../pt/" lang="pt-PT" hreflang="pt" data-offer="Esta página também está em português">Português</a></li>
+          <li><a href="../ro/" lang="ro" hreflang="ro" data-offer="Pagina este disponibilă și în română">Română</a></li>
+          <li><a href="../sv/" lang="sv" hreflang="sv" data-offer="Den här sidan finns även på svenska">Svenska</a></li>
+          <li><a href="../tr/" lang="tr" hreflang="tr" aria-current="page">Türkçe</a></li>
+          <li><a href="../el/" lang="el" hreflang="el" data-offer="Αυτή η σελίδα υπάρχει και στα ελληνικά">Ελληνικά</a></li>
+          <li><a href="../ru/" lang="ru" hreflang="ru" data-offer="Эта страница есть и на русском">Русский</a></li>
+          <li><a href="../uk/" lang="uk" hreflang="uk" data-offer="Ця сторінка є також українською">Українська</a></li>
+          <li><a href="../ar/" lang="ar" hreflang="ar" data-offer="هذه الصفحة متاحة أيضًا بالعربية">العربية</a></li>
+          <li><a href="../hi/" lang="hi" hreflang="hi" data-offer="यह पेज हिन्दी में भी उपलब्ध है">हिन्दी</a></li>
+          <li><a href="../zh/" lang="zh-Hans" hreflang="zh" data-offer="本页也有中文版">中文</a></li>
+          <li><a href="../ja/" lang="ja" hreflang="ja" data-offer="このページは日本語でもご覧いただけます">日本語</a></li>
+          <li><a href="../ko/" lang="ko" hreflang="ko" data-offer="이 페이지는 한국어로도 볼 수 있습니다">한국어</a></li>
+        </ul>
+      </details>
+    </div>
+  </nav>
+
+  <div class="wrap hero-grid">
+    <div class="pitch">
+      <h1>Kendi yolunu bul.</h1>
+      <p>Trevy, sinyalinin bittiği yerde de çalışmaya devam eden bir yürüyüş haritası ve kayıt uygulaması. Ücretsiz, hem de tamamı.</p>
+      <a class="stripe" data-get="Android için Trevy’yi indir" href="#get">Yakında Android’de</a>
+    </div>
+    <div class="phones">
+      <figure class="phone back"><img src="../assets/record.webp" width="720" height="1452" alt="Trevy, renkli patikaların olduğu topografik haritada bir yürüyüşü kaydediyor"></figure>
+      <figure class="phone front"><img src="../assets/round-trip.webp" width="720" height="1609" alt="Trevy’de planlanmış 10,5 km’lik dairesel rota: 3 sa 45 dk, 428 m çıkış ve 428 m iniş" fetchpriority="high"></figure>
+    </div>
+  </div>
+
+  <svg class="ridge" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0,300 L0,252 L150,205 L470,20 L650,160 L818,72 L1170,250 L1440,215 L1440,300Z"/></svg>
+</header>
+
+<main id="main">
+  <div class="hike">
+    <svg class="trail" aria-hidden="true"><path class="bed"/><path class="walked"/></svg>
+
+    <section class="free wrap">
+      <h2>Kayıt olmak yok.<br>Ödeme yapmak yok.</h2>
+      <i class="wp" aria-hidden="true"></i>
+      <ul>
+        <li>Hesap yok</li>
+        <li>Reklam yok</li>
+        <li>Ücretli sürüm yok</li>
+        <li>Yürüyüşlerini gören bir Trevy sunucusu yok</li>
+      </ul>
+    </section>
+
+    <section class="route wrap" id="route" aria-label="Özellikler">
+      <article class="stop">
+        <div class="words">
+          <h2>Haritaya dokun. Patika seni izlesin.</h2>
+          <p>İki noktaya dokun, Trevy onları işaretli patikalarla birleştirsin, hem de doğrudan telefonunda. Fikrini değiştirirsen noktayı sürükle. Kapalı bir ormanı bir kez işaretle, bütün rotalar çevresinden dolaşsın.</p>
+          <p>Hiç planın yok mu? Dairesel bir rota iste, beğenmezsen başka bir tane iste.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#0057D9" d="M6 21h48v18H6z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/plan.webp" width="720" height="1528" alt="Trevy’de 2,1 km’lik bir rotanın planlanması: mesafe, süre, çıkış ve iniş"></figure></div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>Pes etmeyen bir kayıt.</h2>
+          <p>Sinyal gitsin, uygulamayı kapat, hatta çöksün. O ana kadarki her şey çoktan yazıldı; tek dokunuşla aynı yürüyüşe devam edersin.</p>
+          <p>Yol boyunca fotoğraf ekle. Rotayla birlikte telefonunda kalırlar.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#D8232A" d="M22 6h16v16h16v16H38v16H22V38H6V22h16z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/resume.webp" width="720" height="1609" alt="Trevy devam etmeyi öneriyor: son kayıt yarıda kesildi, o ana kadarki her şey güvende"></figure></div>
+      </article>
+
+      <article class="stop">
+        <div class="words">
+          <h2>Telefona değil, manzaraya bak.</h2>
+          <p>Trevy her dönüşü sesli söyler ve hangi patikaya gireceğini belirtir. Önündeki çıkışları gösterir, rotadan ayrıldığında haber verir.</p>
+          <p>Bu kadar yeter mi? “Dönüş yolu” seni geldiğin yoldan geri götürür.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#F2B200" d="M30 8l24 44H6z"/></svg>
+        <div class="show">
+          <blockquote class="spoken">
+            <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M54 70V40q0-12-12-12H16M32 10L14 28l18 18"/></svg>
+            <p>“200 metre sonra sola dön, <b>mavi</b> patikaya.”</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>Tepeyi çıkmadan önce tanı.</h2>
+          <p>Yükseklik profilinde parmağını kaydır; ne kadar dikleştiğini, zeminin ne olduğunu ve en zor kısmın ne kadar zor olduğunu gör.</p>
+          <p>Yürüyüş süreleri senin hızına göre hesaplanır; yani tabelayı boyayan kişiyi değil, seni anlatır.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><circle cx="30" cy="30" r="20" fill="#0B8A3E"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/trip.webp" width="720" height="1609" alt="Trevy’de tamamlanmış bir yürüyüş, yükseklik profili ve işaretlenmiş dik kısımlarıyla"></figure></div>
+      </article>
+    </section>
+  </div>
+
+  <section class="offline" id="offline">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2>Koca bir ülkeyi çantana koy.</h2>
+      <p class="lead">Dünyanın herhangi bir yerinden bir ülke veya bölge seç ve Wi-Fi ile indir. Sonra uçak modunu aç. Çalışmaya devam edenler:</p>
+      <ul class="works">
+        <li>Harita</li><li>Arazi</li><li>Patikalar</li><li>Arama</li><li>Rota</li><li>Yönlendirme</li>
+      </ul>
+      <p class="aside">Küçük bir yere mi gidiyorsun? Yalnızca ekranındaki alanı kaydet. Tek bir anahtarla da Trevy mobil veriyi hiç kullanmaz.</p>
+    </div>
+  </section>
+
+  <section class="marks">
+    <div class="wrap">
+      <h2>Ağaçtaki işaret, haritandaki işarettir.</h2>
+      <p class="lead">Trevy patika işaretlerini boyandıkları gibi çizer, sade mavi şeritten hacıların deniz kabuğuna kadar. Bir işaret bilinmiyorsa uydurmak yerine hiç göstermez.</p>
+      <div class="signs" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="more wrap">
+    <h2>Çantada bunlar da var</h2>
+    <dl>
+      <div><dt>Güneş ve Gece</dt><dd>Biri öğle parlaklığı için, diğeri OLED ekranlar için gerçek siyah iki harita.</dd></div>
+      <div><dt>Arama</dt><dd>Zirveler, köyler, pınarlar, dağ evleri ve koordinatlar.</dd></div>
+      <div><dt>GPX al, GPX ver</dt><dd>Bir dosyayı doğrudan başka bir uygulamadan aç veya kendininkini paylaş.</dd></div>
+      <div><dt>Gezilerim</dt><dd>Klasörler, notlar, fotoğraflar ve kayıtlı yerler.</dd></div>
+      <div><dt>Ölç</dt><dd>Haritada istediğin mesafeyi veya alanı ölç.</dd></div>
+      <div><dt>Mil veya kilometre</dt><dd>Eş yükselti eğrilerine kadar fit veya metre de.</dd></div>
+    </dl>
+  </section>
+
+  <section class="langs" aria-label="Trevy 22 dil konuşuyor">
+    <p class="wrap">“Yürüyüşü başlat”, Trevy’nin konuştuğu 22 dilin hepsinde</p>
+    <div class="belt" aria-hidden="true"><div class="run"></div></div>
+  </section>
+
+  <section class="questions wrap" id="questions">
+    <h2>Yola çıkmadan önce</h2>
+    <div>
+      <details><summary>Bunun altında ne var?</summary><p>Hiçbir şey. Trevy’de reklam, ücretli sürüm veya hesap yok. Haritalar çoğunlukla OpenStreetMap olmak üzere açık verilerden yapılır, rotaları da telefonun bulur.</p></details>
+      <details><summary>Yürüyüşlerim nereye gidiyor?</summary><p>Hiçbir yere. Kayıtlar, fotoğraflar ve notlar sen paylaşana kadar telefonunda kalır. Trevy harita verileri için ve sen istediğinde dünya çapında arama için internete bağlanır.</p></details>
+      <details><summary>Yürüdüğüm yerde çalışır mı?</summary><p>Harita bütün dünyayı kapsar. Kaç patika ve işaret göreceğin, gönüllülerin bölgende OpenStreetMap’e neler eklediğine bağlı.</p></details>
+      <details><summary>iPhone sürümü var mı?</summary><p>Henüz yok. Trevy önce Android için yapılıyor.</p></details>
+    </div>
+  </section>
+
+  <section class="get" id="get">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <svg class="mark" viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <h2>Patika burada başlıyor.</h2>
+      <p data-note="Android için ücretsiz. Hesap gerekmez.">Android için Trevy neredeyse hazır. İndirme bağlantısı bu sayfada olacak.</p>
+      <a class="stripe" data-get="Android için Trevy’yi indir" data-final hidden href="#get">Yakında Android’de</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Ekran görüntülerindeki harita verileri © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap katkıda bulunanları</a>. Bu sayfadaki eş yükselti eğrileri, Macaristan’daki Dobogókő’nün gerçek yamaçlarıdır; kaynak: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>. Yazı tipi: <a href="../assets/OFL.txt">Barlow</a>.</p>
+  <button class="cookie-settings" type="button" aria-controls="cookie-consent" aria-expanded="false" hidden>Çerez ayarları</button>
+</footer>
+
+<section class="cookie-consent" id="cookie-consent" aria-labelledby="cookie-title" hidden>
+  <div class="topo" aria-hidden="true"></div>
+  <h2 id="cookie-title" tabindex="-1">Analiz çerezleri</h2>
+  <p>İznin olursa, insanların bu siteyi nasıl bulduğunu ve kullandığını görmek için Google Analytics çerezleri kullanırız. Seçimini istediğin zaman Çerez ayarlarından değiştirebilirsin.</p>
+  <div class="cookie-actions">
+    <button class="cookie-decline" type="button">Reddet</button>
+    <button class="stripe cookie-accept" type="button">Analize izin ver</button>
+  </div>
+</section>
+<script src="../main.js"></script>
+</body>
+</html>

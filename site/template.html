@@ -1,0 +1,203 @@
+<!doctype html>
+<!-- {{built}} -->
+<html lang="{{tag}}" dir="{{dir}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{url}}">
+{{alternates}}
+<meta name="theme-color" content="#2E4A39">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{url}}">
+<meta property="og:title" content="{{og_title}}">
+<meta property="og:description" content="{{og_description}}">
+<meta property="og:locale" content="{{locale}}">
+<meta property="og:image" content="https://trevy.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{root}}assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{root}}assets/apple-touch-icon.png">
+<link rel="preload" href="{{root}}assets/Barlow-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{root}}style.css">
+</head>
+<body>
+<a class="skip" href="#main">{{skip}}</a>
+
+<header class="hero" id="top">
+  <div class="topo" aria-hidden="true"></div>
+  <a class="offer" hidden></a>
+
+  <nav class="nav wrap" aria-label="{{nav_main}}">
+    <a class="brand" href="#top" aria-label="{{nav_top}}">
+      <svg viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <span>trevy</span>
+    </a>
+    <div class="links">
+      <a href="#route">{{nav_features}}</a>
+      <a href="#offline">{{nav_offline}}</a>
+      <a href="#questions">{{nav_questions}}</a>
+      <details class="pick">
+        <summary aria-label="{{language}}: {{name}}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>{{name}}</summary>
+        <ul>
+{{languages}}
+        </ul>
+      </details>
+    </div>
+  </nav>
+
+  <div class="wrap hero-grid">
+    <div class="pitch">
+      <h1>{{hero_h}}</h1>
+      <p>{{hero_p}}</p>
+      <a class="stripe" data-get="{{ready}}" href="#get">{{soon}}</a>
+    </div>
+    <div class="phones">
+      <figure class="phone back"><img src="{{root}}assets/record.webp" width="720" height="1452" alt="{{alt_record}}"></figure>
+      <figure class="phone front"><img src="{{root}}assets/round-trip.webp" width="720" height="1609" alt="{{alt_round_trip}}" fetchpriority="high"></figure>
+    </div>
+  </div>
+
+  <svg class="ridge" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0,300 L0,252 L150,205 L470,20 L650,160 L818,72 L1170,250 L1440,215 L1440,300Z"/></svg>
+</header>
+
+<main id="main">
+  <div class="hike">
+    <svg class="trail" aria-hidden="true"><path class="bed"/><path class="walked"/></svg>
+
+    <section class="free wrap">
+      <h2>{{free_h}}</h2>
+      <i class="wp" aria-hidden="true"></i>
+      <ul>
+        <li>{{free_1}}</li>
+        <li>{{free_2}}</li>
+        <li>{{free_3}}</li>
+        <li>{{free_4}}</li>
+      </ul>
+    </section>
+
+    <section class="route wrap" id="route" aria-label="{{nav_features}}">
+      <article class="stop">
+        <div class="words">
+          <h2>{{plan_h}}</h2>
+          <p>{{plan_1}}</p>
+          <p>{{plan_2}}</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#0057D9" d="M6 21h48v18H6z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="{{root}}assets/plan.webp" width="720" height="1528" alt="{{alt_plan}}"></figure></div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>{{record_h}}</h2>
+          <p>{{record_1}}</p>
+          <p>{{record_2}}</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#D8232A" d="M22 6h16v16h16v16H38v16H22V38H6V22h16z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="{{root}}assets/resume.webp" width="720" height="1609" alt="{{alt_resume}}"></figure></div>
+      </article>
+
+      <article class="stop">
+        <div class="words">
+          <h2>{{guide_h}}</h2>
+          <p>{{guide_1}}</p>
+          <p>{{guide_2}}</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#F2B200" d="M30 8l24 44H6z"/></svg>
+        <div class="show">
+          <blockquote class="spoken">
+            <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M54 70V40q0-12-12-12H16M32 10L14 28l18 18"/></svg>
+            <p>{{say}}</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>{{hill_h}}</h2>
+          <p>{{hill_1}}</p>
+          <p>{{hill_2}}</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><circle cx="30" cy="30" r="20" fill="#0B8A3E"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="{{root}}assets/trip.webp" width="720" height="1609" alt="{{alt_trip}}"></figure></div>
+      </article>
+    </section>
+  </div>
+
+  <section class="offline" id="offline">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2>{{offline_h}}</h2>
+      <p class="lead">{{offline_1}}</p>
+      <ul class="works">
+        <li>{{works_map}}</li><li>{{works_terrain}}</li><li>{{works_trails}}</li><li>{{works_search}}</li><li>{{works_routing}}</li><li>{{works_guidance}}</li>
+      </ul>
+      <p class="aside">{{offline_2}}</p>
+    </div>
+  </section>
+
+  <section class="marks">
+    <div class="wrap">
+      <h2>{{marks_h}}</h2>
+      <p class="lead">{{marks_1}}</p>
+      <div class="signs" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="more wrap">
+    <h2>{{more_h}}</h2>
+    <dl>
+      <div><dt>{{themes_h}}</dt><dd>{{themes_p}}</dd></div>
+      <div><dt>{{search_h}}</dt><dd>{{search_p}}</dd></div>
+      <div><dt>{{gpx_h}}</dt><dd>{{gpx_p}}</dd></div>
+      <div><dt>{{trips_h}}</dt><dd>{{trips_p}}</dd></div>
+      <div><dt>{{measure_h}}</dt><dd>{{measure_p}}</dd></div>
+      <div><dt>{{units_h}}</dt><dd>{{units_p}}</dd></div>
+    </dl>
+  </section>
+
+  <section class="langs" aria-label="{{langs_label}}">
+    <p class="wrap">{{langs}}</p>
+    <div class="belt" aria-hidden="true"><div class="run"></div></div>
+  </section>
+
+  <section class="questions wrap" id="questions">
+    <h2>{{questions_h}}</h2>
+    <div>
+      <details><summary>{{q_1}}</summary><p>{{a_1}}</p></details>
+      <details><summary>{{q_2}}</summary><p>{{a_2}}</p></details>
+      <details><summary>{{q_3}}</summary><p>{{a_3}}</p></details>
+      <details><summary>{{q_4}}</summary><p>{{a_4}}</p></details>
+    </div>
+  </section>
+
+  <section class="get" id="get">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <svg class="mark" viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <h2>{{get_h}}</h2>
+      <p data-note="{{get_ready}}">{{get_soon}}</p>
+      <a class="stripe" data-get="{{ready}}" data-final hidden href="#get">{{soon}}</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>{{footer}}</p>
+  <button class="cookie-settings" type="button" aria-controls="cookie-consent" aria-expanded="false" hidden>{{cookie_settings}}</button>
+</footer>
+
+<section class="cookie-consent" id="cookie-consent" aria-labelledby="cookie-title" hidden>
+  <div class="topo" aria-hidden="true"></div>
+  <h2 id="cookie-title" tabindex="-1">{{cookie_h}}</h2>
+  <p>{{cookie_p}}</p>
+  <div class="cookie-actions">
+    <button class="cookie-decline" type="button">{{cookie_decline}}</button>
+    <button class="stripe cookie-accept" type="button">{{cookie_accept}}</button>
+  </div>
+</section>
+<script src="{{root}}main.js"></script>
+</body>
+</html>
