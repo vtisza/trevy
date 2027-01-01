@@ -1,0 +1,246 @@
+<!doctype html>
+<!-- Built by site/build.py from site/template.html. Do not edit here. -->
+<html lang="el" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trevy: δωρεάν χάρτης πεζοπορίας και καταγραφή εκτός σύνδεσης</title>
+<meta name="description" content="Σχεδιάστε σε σημασμένα μονοπάτια, καταγράψτε την πεζοπορία σας και βρείτε τον δρόμο της επιστροφής, με ολόκληρες χώρες στο τηλέφωνό σας. Δωρεάν, χωρίς λογαριασμό και διαφημίσεις.">
+<link rel="canonical" href="https://trevy.dev/el/">
+<link rel="alternate" hreflang="id" href="https://trevy.dev/id/">
+<link rel="alternate" hreflang="cs" href="https://trevy.dev/cs/">
+<link rel="alternate" hreflang="de" href="https://trevy.dev/de/">
+<link rel="alternate" hreflang="en" href="https://trevy.dev/">
+<link rel="alternate" hreflang="es" href="https://trevy.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://trevy.dev/fr/">
+<link rel="alternate" hreflang="it" href="https://trevy.dev/it/">
+<link rel="alternate" hreflang="hu" href="https://trevy.dev/hu/">
+<link rel="alternate" hreflang="nl" href="https://trevy.dev/nl/">
+<link rel="alternate" hreflang="pl" href="https://trevy.dev/pl/">
+<link rel="alternate" hreflang="pt" href="https://trevy.dev/pt/">
+<link rel="alternate" hreflang="ro" href="https://trevy.dev/ro/">
+<link rel="alternate" hreflang="sv" href="https://trevy.dev/sv/">
+<link rel="alternate" hreflang="tr" href="https://trevy.dev/tr/">
+<link rel="alternate" hreflang="el" href="https://trevy.dev/el/">
+<link rel="alternate" hreflang="ru" href="https://trevy.dev/ru/">
+<link rel="alternate" hreflang="uk" href="https://trevy.dev/uk/">
+<link rel="alternate" hreflang="ar" href="https://trevy.dev/ar/">
+<link rel="alternate" hreflang="hi" href="https://trevy.dev/hi/">
+<link rel="alternate" hreflang="zh" href="https://trevy.dev/zh/">
+<link rel="alternate" hreflang="ja" href="https://trevy.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://trevy.dev/ko/">
+<link rel="alternate" hreflang="x-default" href="https://trevy.dev/">
+<meta name="theme-color" content="#2E4A39">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://trevy.dev/el/">
+<meta property="og:title" content="Trevy. Βρείτε τον δικό σας δρόμο.">
+<meta property="og:description" content="Δωρεάν χάρτης πεζοπορίας με καταγραφή, που λειτουργεί χωρίς σήμα, λογαριασμό ή διαφημίσεις.">
+<meta property="og:locale" content="el_GR">
+<meta property="og:image" content="https://trevy.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/Barlow-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+<header class="hero" id="top">
+  <div class="topo" aria-hidden="true"></div>
+  <a class="offer" hidden></a>
+
+  <nav class="nav wrap" aria-label="Κύριο μενού">
+    <a class="brand" href="#top" aria-label="Trevy, αρχή της σελίδας">
+      <svg viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <span>trevy</span>
+    </a>
+    <div class="links">
+      <a href="#route">Λειτουργίες</a>
+      <a href="#offline">Εκτός σύνδεσης</a>
+      <a href="#questions">Ερωτήσεις</a>
+      <details class="pick">
+        <summary aria-label="Γλώσσα: Ελληνικά"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>Ελληνικά</summary>
+        <ul>
+          <li><a href="../id/" lang="id" hreflang="id" data-offer="Halaman ini juga tersedia dalam bahasa Indonesia">Bahasa Indonesia</a></li>
+          <li><a href="../cs/" lang="cs" hreflang="cs" data-offer="Tato stránka je i v češtině">Čeština</a></li>
+          <li><a href="../de/" lang="de" hreflang="de" data-offer="Diese Seite gibt es auch auf Deutsch">Deutsch</a></li>
+          <li><a href="../" lang="en" hreflang="en" data-offer="This page is also in English">English</a></li>
+          <li><a href="../es/" lang="es" hreflang="es" data-offer="Esta página también está en español">Español</a></li>
+          <li><a href="../fr/" lang="fr" hreflang="fr" data-offer="Cette page existe aussi en français">Français</a></li>
+          <li><a href="../it/" lang="it" hreflang="it" data-offer="Questa pagina è disponibile anche in italiano">Italiano</a></li>
+          <li><a href="../hu/" lang="hu" hreflang="hu" data-offer="Ez az oldal magyarul is elérhető">Magyar</a></li>
+          <li><a href="../nl/" lang="nl" hreflang="nl" data-offer="Deze pagina is er ook in het Nederlands">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" hreflang="pl" data-offer="Ta strona jest też po polsku">Polski</a></li>
+          <li><a href="../pt/" lang="pt-PT" hreflang="pt" data-offer="Esta página também está em português">Português</a></li>
+          <li><a href="../ro/" lang="ro" hreflang="ro" data-offer="Pagina este disponibilă și în română">Română</a></li>
+          <li><a href="../sv/" lang="sv" hreflang="sv" data-offer="Den här sidan finns även på svenska">Svenska</a></li>
+          <li><a href="../tr/" lang="tr" hreflang="tr" data-offer="Bu sayfanın Türkçesi de var">Türkçe</a></li>
+          <li><a href="../el/" lang="el" hreflang="el" aria-current="page">Ελληνικά</a></li>
+          <li><a href="../ru/" lang="ru" hreflang="ru" data-offer="Эта страница есть и на русском">Русский</a></li>
+          <li><a href="../uk/" lang="uk" hreflang="uk" data-offer="Ця сторінка є також українською">Українська</a></li>
+          <li><a href="../ar/" lang="ar" hreflang="ar" data-offer="هذه الصفحة متاحة أيضًا بالعربية">العربية</a></li>
+          <li><a href="../hi/" lang="hi" hreflang="hi" data-offer="यह पेज हिन्दी में भी उपलब्ध है">हिन्दी</a></li>
+          <li><a href="../zh/" lang="zh-Hans" hreflang="zh" data-offer="本页也有中文版">中文</a></li>
+          <li><a href="../ja/" lang="ja" hreflang="ja" data-offer="このページは日本語でもご覧いただけます">日本語</a></li>
+          <li><a href="../ko/" lang="ko" hreflang="ko" data-offer="이 페이지는 한국어로도 볼 수 있습니다">한국어</a></li>
+        </ul>
+      </details>
+    </div>
+  </nav>
+
+  <div class="wrap hero-grid">
+    <div class="pitch">
+      <h1>Βρείτε τον δικό σας δρόμο.</h1>
+      <p>Το Trevy είναι χάρτης πεζοπορίας με καταγραφή, που συνεχίζει να λειτουργεί εκεί όπου το σήμα σας χάνεται. Είναι δωρεάν, ολόκληρο.</p>
+      <a class="stripe" data-get="Αποκτήστε το Trevy για Android" href="#get">Σύντομα για Android</a>
+    </div>
+    <div class="phones">
+      <figure class="phone back"><img src="../assets/record.webp" width="720" height="1452" alt="Το Trevy καταγράφει μια πεζοπορία σε τοπογραφικό χάρτη με χρωματιστά μονοπάτια"></figure>
+      <figure class="phone front"><img src="../assets/round-trip.webp" width="720" height="1609" alt="Κυκλική διαδρομή 10,5 km σχεδιασμένη στο Trevy: 3 ώρες και 45 λεπτά, 428 m ανάβαση και 428 m κατάβαση" fetchpriority="high"></figure>
+    </div>
+  </div>
+
+  <svg class="ridge" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0,300 L0,252 L150,205 L470,20 L650,160 L818,72 L1170,250 L1440,215 L1440,300Z"/></svg>
+</header>
+
+<main id="main">
+  <div class="hike">
+    <svg class="trail" aria-hidden="true"><path class="bed"/><path class="walked"/></svg>
+
+    <section class="free wrap">
+      <h2>Καμία εγγραφή.<br>Καμία πληρωμή.</h2>
+      <i class="wp" aria-hidden="true"></i>
+      <ul>
+        <li>Χωρίς λογαριασμό</li>
+        <li>Χωρίς διαφημίσεις</li>
+        <li>Χωρίς έκδοση επί πληρωμή</li>
+        <li>Χωρίς διακομιστή Trevy που βλέπει τις πεζοπορίες σας</li>
+      </ul>
+    </section>
+
+    <section class="route wrap" id="route" aria-label="Λειτουργίες">
+      <article class="stop">
+        <div class="words">
+          <h2>Αγγίξτε τον χάρτη. Το μονοπάτι ακολουθεί.</h2>
+          <p>Πατήστε σε δύο σημεία και το Trevy τα ενώνει μέσα από σημασμένα μονοπάτια, απευθείας στο τηλέφωνό σας. Σύρετε ένα σημείο αν αλλάξετε γνώμη. Σημειώστε μία φορά ένα κλειστό δάσος και κάθε διαδρομή θα το παρακάμπτει.</p>
+          <p>Κανένα σχέδιο; Ζητήστε μια κυκλική διαδρομή και, αν δεν σας αρέσει, ζητήστε άλλη μία.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#0057D9" d="M6 21h48v18H6z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/plan.webp" width="720" height="1528" alt="Σχεδιασμός διαδρομής 2,1 km στο Trevy, με απόσταση, χρόνο, ανάβαση και κατάβαση"></figure></div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>Μια καταγραφή που δεν τα παρατάει.</h2>
+          <p>Χάστε το σήμα, κλείστε την εφαρμογή, αφήστε την να κολλήσει. Όλα μέχρι εκείνη τη στιγμή έχουν ήδη γραφτεί, και με ένα πάτημα συνεχίζετε την ίδια πεζοπορία.</p>
+          <p>Προσθέστε φωτογραφίες στον δρόμο. Μένουν μαζί με τη διαδρομή, στο τηλέφωνό σας.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#D8232A" d="M22 6h16v16h16v16H38v16H22V38H6V22h16z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/resume.webp" width="720" height="1609" alt="Το Trevy προτείνει συνέχεια: η τελευταία καταγραφή διακόπηκε, όλα μέχρι εκείνη τη στιγμή είναι ασφαλή"></figure></div>
+      </article>
+
+      <article class="stop">
+        <div class="words">
+          <h2>Κοιτάξτε τη θέα, όχι το τηλέφωνο.</h2>
+          <p>Το Trevy λέει κάθε στροφή δυνατά και ονομάζει το μονοπάτι στο οποίο στρίβετε. Δείχνει τις αναβάσεις που απομένουν και σας ειδοποιεί όταν βγείτε από τη διαδρομή.</p>
+          <p>Αρκετά για σήμερα; Η «Επιστροφή» σας οδηγεί πίσω από τον δρόμο που ήρθατε.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#F2B200" d="M30 8l24 44H6z"/></svg>
+        <div class="show">
+          <blockquote class="spoken">
+            <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M54 70V40q0-12-12-12H16M32 10L14 28l18 18"/></svg>
+            <p>«Σε 200 μέτρα, στρίψτε αριστερά, στο <b>μπλε</b> μονοπάτι.»</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>Γνωρίστε την ανηφόρα πριν την ανεβείτε.</h2>
+          <p>Σύρετε κατά μήκος του υψομετρικού προφίλ και δείτε πόσο απότομη γίνεται, τι πατάτε και πόσο δύσκολο είναι το δυσκολότερο κομμάτι.</p>
+          <p>Οι χρόνοι βασίζονται στη δική σας ταχύτητα, άρα αφορούν εσάς και όχι εκείνον που έβαψε την πινακίδα.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><circle cx="30" cy="30" r="20" fill="#0B8A3E"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/trip.webp" width="720" height="1609" alt="Ολοκληρωμένη πεζοπορία στο Trevy με το υψομετρικό προφίλ και τα απότομα σημεία της"></figure></div>
+      </article>
+    </section>
+  </div>
+
+  <section class="offline" id="offline">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2>Πάρτε μαζί σας μια ολόκληρη χώρα.</h2>
+      <p class="lead">Διαλέξτε μια χώρα ή περιοχή οπουδήποτε στον κόσμο και κατεβάστε την μέσω Wi-Fi. Μετά ενεργοποιήστε τη λειτουργία πτήσης. Αυτά συνεχίζουν να λειτουργούν:</p>
+      <ul class="works">
+        <li>Χάρτης</li><li>Ανάγλυφο</li><li>Μονοπάτια</li><li>Αναζήτηση</li><li>Διαδρομές</li><li>Καθοδήγηση</li>
+      </ul>
+      <p class="aside">Πηγαίνετε κάπου κοντά; Αποθηκεύστε μόνο την περιοχή που βλέπετε στην οθόνη. Και με έναν διακόπτη το Trevy δεν χρησιμοποιεί καθόλου δεδομένα κινητής.</p>
+    </div>
+  </section>
+
+  <section class="marks">
+    <div class="wrap">
+      <h2>Το σημάδι στο δέντρο είναι το σημάδι στον χάρτη σας.</h2>
+      <p class="lead">Το Trevy σχεδιάζει τα σημάδια των μονοπατιών όπως είναι βαμμένα, από την απλή μπλε λωρίδα ως το κοχύλι του προσκυνητή. Όταν ένα σημάδι δεν είναι γνωστό, δεν δείχνει κανένα αντί να το επινοήσει.</p>
+      <div class="signs" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="more wrap">
+    <h2>Επίσης στο σακίδιο</h2>
+    <dl>
+      <div><dt>Ήλιος και Νύχτα</dt><dd>Ένας χάρτης για το έντονο φως του μεσημεριού και ένας σε απόλυτο μαύρο για οθόνες OLED.</dd></div>
+      <div><dt>Αναζήτηση</dt><dd>Κορυφές, χωριά, πηγές, καταφύγια και συντεταγμένες.</dd></div>
+      <div><dt>GPX μέσα και έξω</dt><dd>Ανοίξτε ένα αρχείο απευθείας από άλλη εφαρμογή ή μοιραστείτε το δικό σας.</dd></div>
+      <div><dt>Οι διαδρομές μου</dt><dd>Φάκελοι, σημειώσεις, φωτογραφίες και αποθηκευμένα μέρη.</dd></div>
+      <div><dt>Μέτρηση</dt><dd>Μετρήστε οποιαδήποτε απόσταση ή έκταση στον χάρτη.</dd></div>
+      <div><dt>Μίλια ή χιλιόμετρα</dt><dd>Και πόδια ή μέτρα, μέχρι και στις ισοϋψείς.</dd></div>
+    </dl>
+  </section>
+
+  <section class="langs" aria-label="Το Trevy μιλά 22 γλώσσες">
+    <p class="wrap">«Έναρξη πεζοπορίας», και στις 22 γλώσσες που μιλά το Trevy</p>
+    <div class="belt" aria-hidden="true"><div class="run"></div></div>
+  </section>
+
+  <section class="questions wrap" id="questions">
+    <h2>Πριν ξεκινήσετε</h2>
+    <div>
+      <details><summary>Πού είναι η παγίδα;</summary><p>Δεν υπάρχει. Το Trevy δεν έχει διαφημίσεις, έκδοση επί πληρωμή ή λογαριασμό. Οι χάρτες φτιάχνονται από ανοιχτά δεδομένα, κυρίως του OpenStreetMap, και τις διαδρομές τις βρίσκει το τηλέφωνό σας.</p></details>
+      <details><summary>Πού πηγαίνουν οι πεζοπορίες μου;</summary><p>Πουθενά. Οι καταγραφές, οι φωτογραφίες και οι σημειώσεις μένουν στο τηλέφωνό σας μέχρι να τις μοιραστείτε. Το Trevy συνδέεται στο διαδίκτυο για δεδομένα χάρτη, και για παγκόσμια αναζήτηση όταν τη ζητήσετε.</p></details>
+      <details><summary>Λειτουργεί εκεί που περπατάω;</summary><p>Ο χάρτης καλύπτει όλο τον κόσμο. Πόσα μονοπάτια και σημάδια βλέπετε εξαρτάται από το τι έχουν προσθέσει οι εθελοντές στο OpenStreetMap στην περιοχή σας.</p></details>
+      <details><summary>Υπάρχει έκδοση για iPhone;</summary><p>Όχι ακόμη. Το Trevy φτιάχνεται πρώτα για Android.</p></details>
+    </div>
+  </section>
+
+  <section class="get" id="get">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <svg class="mark" viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <h2>Το μονοπάτι ξεκινά εδώ.</h2>
+      <p data-note="Δωρεάν για Android. Δεν χρειάζεται λογαριασμός.">Το Trevy για Android είναι σχεδόν έτοιμο. Θα μπορείτε να το κατεβάσετε από αυτή τη σελίδα.</p>
+      <a class="stripe" data-get="Αποκτήστε το Trevy για Android" data-final hidden href="#get">Σύντομα για Android</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Δεδομένα χάρτη στα στιγμιότυπα © <a href="https://www.openstreetmap.org/copyright">συνεισφέροντες του OpenStreetMap</a>. Οι ισοϋψείς αυτής της σελίδας είναι οι πραγματικές πλαγιές του Dobogókő στην Ουγγαρία, από τα <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>. Γραμματοσειρά: <a href="../assets/OFL.txt">Barlow</a>.</p>
+  <button class="cookie-settings" type="button" aria-controls="cookie-consent" aria-expanded="false" hidden>Ρυθμίσεις cookie</button>
+</footer>
+
+<section class="cookie-consent" id="cookie-consent" aria-labelledby="cookie-title" hidden>
+  <div class="topo" aria-hidden="true"></div>
+  <h2 id="cookie-title" tabindex="-1">Cookie ανάλυσης</h2>
+  <p>Με την άδειά σας, χρησιμοποιούμε cookie του Google Analytics για να βλέπουμε πώς βρίσκουν και χρησιμοποιούν οι επισκέπτες αυτόν τον ιστότοπο. Μπορείτε να αλλάξετε την επιλογή σας οποτεδήποτε στις Ρυθμίσεις cookie.</p>
+  <div class="cookie-actions">
+    <button class="cookie-decline" type="button">Απόρριψη</button>
+    <button class="stripe cookie-accept" type="button">Αποδοχή ανάλυσης</button>
+  </div>
+</section>
+<script src="../main.js"></script>
+</body>
+</html>

@@ -2,6 +2,10 @@
 @font-face { font-family: Barlow; font-weight: 500; font-display: swap; src: url(assets/Barlow-Medium.woff2) format("woff2"); }
 @font-face { font-family: Barlow; font-weight: 600; font-display: swap; src: url(assets/Barlow-SemiBold.woff2) format("woff2"); }
 @font-face { font-family: Barlow; font-weight: 700; font-display: swap; src: url(assets/Barlow-Bold.woff2) format("woff2"); }
+/* Ș and Ț, which the files above do not have. */
+@font-face { font-family: Barlow; font-weight: 500; font-display: swap; src: url(assets/Barlow-Medium-ro.woff2) format("woff2"); unicode-range: U+218-21B; }
+@font-face { font-family: Barlow; font-weight: 600; font-display: swap; src: url(assets/Barlow-SemiBold-ro.woff2) format("woff2"); unicode-range: U+218-21B; }
+@font-face { font-family: Barlow; font-weight: 700; font-display: swap; src: url(assets/Barlow-Bold-ro.woff2) format("woff2"); unicode-range: U+218-21B; }
 @font-face { font-family: "Barlow Semi"; font-weight: 700; font-display: swap; src: url(assets/BarlowSemiCondensed-Bold.woff2) format("woff2"); }
 
 :root {
@@ -20,7 +24,7 @@ a { color: inherit; }
 :focus-visible { outline: 3px solid var(--link); outline-offset: 4px; border-radius: 4px; }
 .hero :focus-visible, .get :focus-visible { outline-color: #fff; }
 .wrap { width: min(1200px, 100% - 48px); margin-inline: auto; }
-.skip { position: absolute; left: 16px; top: -80px; z-index: 9; background: #fff; padding: 12px 18px; border-radius: 12px; }
+.skip { position: absolute; inset-inline-start: 16px; top: -80px; z-index: 9; background: #fff; padding: 12px 18px; border-radius: 12px; }
 .skip:focus { top: 16px; }
 
 h1, h2 { font-weight: 700; letter-spacing: -.025em; text-wrap: balance; }
@@ -35,7 +39,7 @@ p { text-wrap: pretty; }
 .stripe {
   display: inline-flex; align-items: center; justify-content: center; min-height: 68px; padding: 10px 34px;
   background: var(--lime); color: #14251B; border-radius: 12px;
-  font-size: 1.3rem; font-weight: 700; text-decoration: none; transition: background-color .2s;
+  font-size: 1.3rem; font-weight: 700; text-align: center; line-height: 1.25; text-decoration: none; transition: background-color .2s;
 }
 .stripe[hidden] { display: none; }
 .stripe:hover { background: #fff; }
@@ -47,9 +51,26 @@ p { text-wrap: pretty; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-size: 1.85rem; font-weight: 700; letter-spacing: -.02em; line-height: 1; }
 .brand svg, .mark { width: 56px; fill: none; stroke: #fff; stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
 .brand .t, .mark .t { stroke: var(--lime); }
-.links { display: flex; gap: 32px; font-weight: 600; }
-.links a { text-decoration: none; padding-block: 10px; }
-.links a:hover { color: var(--lime); }
+.links { display: flex; align-items: center; gap: 32px; font-weight: 600; }
+.links > a { text-decoration: none; padding-block: 10px; }
+.links > a:hover, .pick summary:hover { color: var(--lime); }
+
+/* The other languages */
+.offer { display: block; padding: 10px 24px; background: var(--deep); color: var(--lime); font-weight: 600; text-align: center; }
+.offer[hidden] { display: none; }
+.pick { position: relative; z-index: 5; }
+.pick summary { display: flex; align-items: center; gap: 8px; padding-block: 10px; cursor: pointer; list-style: none; }
+.pick summary::-webkit-details-marker { display: none; }
+.pick svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.pick ul {
+  position: absolute; inset-inline-end: 0; top: 100%; width: min(440px, 100vw - 40px); max-height: 78vh; overflow: auto;
+  columns: 2; column-gap: 8px; padding: 12px; background: #fff; color: var(--ink); border-radius: 12px; box-shadow: 0 14px 36px #111a144d;
+}
+.pick li { break-inside: avoid; }
+.pick li a { display: block; padding: 9px 12px; border-radius: 8px; text-decoration: none; line-height: 1.4; }
+.pick li a:hover { background: var(--wash); }
+.pick li a[aria-current] { background: var(--lime); }
+.pick li :focus-visible { outline-color: var(--link); outline-offset: -3px; }
 .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: start; }
 .pitch { padding-top: clamp(40px, 8vh, 100px); padding-bottom: 24vw; }
 .pitch p { font-size: clamp(1.2rem, 1.8vw, 1.5rem); line-height: 1.42; max-width: 25em; margin: 28px 0 36px; color: #E6EEE6; }
@@ -58,8 +79,8 @@ p { text-wrap: pretty; }
 .phone { width: min(300px, 100%); padding: 9px; background: #0B110D; border-radius: 42px; box-shadow: 0 30px 60px -20px #0009; overflow: hidden; }
 .phone img { width: 100%; border-radius: 33px; }
 .phones .phone { position: absolute; }
-.phones .front { right: 0; top: 18px; width: min(318px, 62%); z-index: 1; }
-.phones .back { right: min(270px, 50%); top: 130px; width: min(280px, 54%); }
+.phones .front { inset-inline-end: 0; top: 18px; width: min(318px, 62%); z-index: 1; }
+.phones .back { inset-inline-end: min(270px, 50%); top: 130px; width: min(280px, 54%); }
 
 .ridge { position: absolute; left: 0; bottom: -1px; width: 100%; height: 20.8vw; z-index: 2; fill: #fff; pointer-events: none; }
 
@@ -97,6 +118,11 @@ p { text-wrap: pretty; }
 .works { display: flex; flex-wrap: wrap; column-gap: .5em; margin-block: 40px; font-size: clamp(2.2rem, 5.4vw, 4.6rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.12; color: var(--lime); }
 .works li:not(:last-child)::after { content: ","; }
 .works li:last-child::after { content: "."; }
+.works:lang(ar) li:not(:last-child)::after { content: "،"; }
+.works:lang(hi) li:last-child::after { content: "।"; }
+.works:is(:lang(ja), :lang(zh)) { column-gap: 0; }
+.works:is(:lang(ja), :lang(zh)) li:not(:last-child)::after { content: "、"; }
+.works:is(:lang(ja), :lang(zh)) li:last-child::after { content: "。"; }
 .aside { max-width: 34em; color: #C9D3CB; }
 
 .marks { background: var(--wash); padding-block: var(--gap); }
@@ -112,19 +138,19 @@ p { text-wrap: pretty; }
 
 .langs { padding-bottom: var(--gap); overflow: clip; }
 .langs p { font-weight: 600; color: var(--soft); margin-bottom: 20px; }
-.belt { background: var(--forest); color: #fff; padding: 20px 0; }
+.belt { direction: ltr; background: var(--forest); color: #fff; padding: 20px 0; }
 .run { display: flex; width: max-content; font-size: 1.7rem; font-weight: 700; animation: belt 90s linear infinite; }
 .run bdi { padding-inline: 28px; white-space: nowrap; }
 .belt:hover .run { animation-play-state: paused; }
 @keyframes belt { to { transform: translateX(-50%); } }
 
 .questions { display: grid; grid-template-columns: 1fr 1.5fr; gap: 48px; padding-bottom: var(--gap); }
-details { border-bottom: 1px solid var(--line); }
-summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 1.35rem; font-weight: 600; line-height: 1.25; }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; font-weight: 500; color: var(--link); font-size: 1.7rem; line-height: 1; }
-details[open] summary::after { content: "–"; }
-details p { padding: 0 48px 26px 0; color: var(--soft); max-width: 38em; }
+.questions details { border-bottom: 1px solid var(--line); }
+.questions summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 1.35rem; font-weight: 600; line-height: 1.25; }
+.questions summary::-webkit-details-marker { display: none; }
+.questions summary::after { content: "+"; font-weight: 500; color: var(--link); font-size: 1.7rem; line-height: 1; }
+.questions details[open] summary::after { content: "–"; }
+.questions details p { padding-block-end: 26px; padding-inline-end: 48px; color: var(--soft); max-width: 38em; }
 
 .get { position: relative; background: var(--forest); color: #fff; text-align: center; padding-block: var(--gap); isolation: isolate; }
 .get .topo { z-index: -1; opacity: .3; }
@@ -189,13 +215,14 @@ footer { padding-block: 36px 48px; font-size: .95rem; color: var(--soft); }
 
 @media (max-width: 860px) {
   .wrap { width: calc(100% - 40px); }
-  .links a:not(:first-child) { display: none; }
+  .links { gap: 20px; }
+  .links > a { display: none; }
   .hero-grid { grid-template-columns: 1fr; gap: 28px; }
   .pitch { padding: 28px 0 0; }
   .stripe { width: 100%; }
   .phones { min-height: 0; height: 560px; }
-  .phones .front { right: 2%; top: 10px; width: 62%; max-width: 270px; }
-  .phones .back { right: auto; left: 0; top: 70px; width: 54%; max-width: 230px; }
+  .phones .front { inset-inline-end: 2%; top: 10px; width: 62%; max-width: 270px; }
+  .phones .back { inset-inline: 0 auto; top: 70px; width: 54%; max-width: 230px; }
 
   .free, .stop { grid-template-columns: 44px 1fr; column-gap: 20px; }
   .free h2, .free ul { grid-column: 2; }
@@ -212,5 +239,19 @@ footer { padding-block: 36px 48px; font-size: .95rem; color: var(--soft); }
   .signs i { width: 44px; height: 44px; background-position-x: calc(var(--i) * -44px); background-size: auto 44px; }
   .more dl, .questions { grid-template-columns: 1fr; }
   .more dl div { padding-bottom: 30px; }
-  details p { padding-right: 0; }
+  .questions details p { padding-inline-end: 0; }
 }
+
+/* Long words, and the scripts that Barlow does not have: the phone's own font,
+   no tightened letters, and room above and below the line where signs need it. */
+h1, h2, dt, summary { overflow-wrap: break-word; }
+:is(h1, h2):is(:lang(de), :lang(nl), :lang(sv), :lang(hu), :lang(cs), :lang(pl), :lang(el), :lang(ru), :lang(uk), :lang(tr), :lang(id)) { hyphens: auto; hyphenate-limit-chars: 12 5 5; }
+body:is(:lang(el), :lang(ru), :lang(uk), :lang(ar), :lang(hi), :lang(ja), :lang(zh), :lang(ko)) { font-family: system-ui, sans-serif; }
+.brand { font-family: Barlow, system-ui, sans-serif; }
+:is(h1, h2, dt, .works, .spoken p):is(:lang(ar), :lang(hi), :lang(ja), :lang(zh), :lang(ko)) { letter-spacing: 0; }
+:is(h1, h2, .works):is(:lang(ja), :lang(zh), :lang(ko)) { line-height: 1.2; }
+:is(h1, h2, .works, .spoken p):is(:lang(ar), :lang(hi)) { line-height: 1.35; }
+h1:is(:lang(el), :lang(ru), :lang(uk), :lang(hi), :lang(ja), :lang(ko)) { font-size: clamp(2.9rem, 6.6vw, 5.8rem); }
+h1:is(:lang(el), :lang(ru), :lang(uk)) { line-height: 1.02; }
+body:lang(ko) { word-break: keep-all; }
+:is(h1, h2):lang(ja) { word-break: auto-phrase; }

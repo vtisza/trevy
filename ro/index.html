@@ -1,0 +1,246 @@
+<!doctype html>
+<!-- Built by site/build.py from site/template.html. Do not edit here. -->
+<html lang="ro" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trevy: hartă de drumeție gratuită și offline</title>
+<meta name="description" content="Planifică pe trasee marcate, înregistrează-ți drumeția și găsește drumul înapoi, cu țări întregi salvate pe telefon. Gratuit, fără cont și fără reclame.">
+<link rel="canonical" href="https://trevy.dev/ro/">
+<link rel="alternate" hreflang="id" href="https://trevy.dev/id/">
+<link rel="alternate" hreflang="cs" href="https://trevy.dev/cs/">
+<link rel="alternate" hreflang="de" href="https://trevy.dev/de/">
+<link rel="alternate" hreflang="en" href="https://trevy.dev/">
+<link rel="alternate" hreflang="es" href="https://trevy.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://trevy.dev/fr/">
+<link rel="alternate" hreflang="it" href="https://trevy.dev/it/">
+<link rel="alternate" hreflang="hu" href="https://trevy.dev/hu/">
+<link rel="alternate" hreflang="nl" href="https://trevy.dev/nl/">
+<link rel="alternate" hreflang="pl" href="https://trevy.dev/pl/">
+<link rel="alternate" hreflang="pt" href="https://trevy.dev/pt/">
+<link rel="alternate" hreflang="ro" href="https://trevy.dev/ro/">
+<link rel="alternate" hreflang="sv" href="https://trevy.dev/sv/">
+<link rel="alternate" hreflang="tr" href="https://trevy.dev/tr/">
+<link rel="alternate" hreflang="el" href="https://trevy.dev/el/">
+<link rel="alternate" hreflang="ru" href="https://trevy.dev/ru/">
+<link rel="alternate" hreflang="uk" href="https://trevy.dev/uk/">
+<link rel="alternate" hreflang="ar" href="https://trevy.dev/ar/">
+<link rel="alternate" hreflang="hi" href="https://trevy.dev/hi/">
+<link rel="alternate" hreflang="zh" href="https://trevy.dev/zh/">
+<link rel="alternate" hreflang="ja" href="https://trevy.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://trevy.dev/ko/">
+<link rel="alternate" hreflang="x-default" href="https://trevy.dev/">
+<meta name="theme-color" content="#2E4A39">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://trevy.dev/ro/">
+<meta property="og:title" content="Trevy. Găsește drumul tău.">
+<meta property="og:description" content="O hartă de drumeție gratuită, cu înregistrare, care funcționează fără semnal, fără cont și fără reclame.">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:image" content="https://trevy.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/Barlow-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Sari la conținut</a>
+
+<header class="hero" id="top">
+  <div class="topo" aria-hidden="true"></div>
+  <a class="offer" hidden></a>
+
+  <nav class="nav wrap" aria-label="Meniu principal">
+    <a class="brand" href="#top" aria-label="Trevy, începutul paginii">
+      <svg viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <span>trevy</span>
+    </a>
+    <div class="links">
+      <a href="#route">Funcții</a>
+      <a href="#offline">Offline</a>
+      <a href="#questions">Întrebări</a>
+      <details class="pick">
+        <summary aria-label="Limbă: Română"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>Română</summary>
+        <ul>
+          <li><a href="../id/" lang="id" hreflang="id" data-offer="Halaman ini juga tersedia dalam bahasa Indonesia">Bahasa Indonesia</a></li>
+          <li><a href="../cs/" lang="cs" hreflang="cs" data-offer="Tato stránka je i v češtině">Čeština</a></li>
+          <li><a href="../de/" lang="de" hreflang="de" data-offer="Diese Seite gibt es auch auf Deutsch">Deutsch</a></li>
+          <li><a href="../" lang="en" hreflang="en" data-offer="This page is also in English">English</a></li>
+          <li><a href="../es/" lang="es" hreflang="es" data-offer="Esta página también está en español">Español</a></li>
+          <li><a href="../fr/" lang="fr" hreflang="fr" data-offer="Cette page existe aussi en français">Français</a></li>
+          <li><a href="../it/" lang="it" hreflang="it" data-offer="Questa pagina è disponibile anche in italiano">Italiano</a></li>
+          <li><a href="../hu/" lang="hu" hreflang="hu" data-offer="Ez az oldal magyarul is elérhető">Magyar</a></li>
+          <li><a href="../nl/" lang="nl" hreflang="nl" data-offer="Deze pagina is er ook in het Nederlands">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" hreflang="pl" data-offer="Ta strona jest też po polsku">Polski</a></li>
+          <li><a href="../pt/" lang="pt-PT" hreflang="pt" data-offer="Esta página também está em português">Português</a></li>
+          <li><a href="../ro/" lang="ro" hreflang="ro" aria-current="page">Română</a></li>
+          <li><a href="../sv/" lang="sv" hreflang="sv" data-offer="Den här sidan finns även på svenska">Svenska</a></li>
+          <li><a href="../tr/" lang="tr" hreflang="tr" data-offer="Bu sayfanın Türkçesi de var">Türkçe</a></li>
+          <li><a href="../el/" lang="el" hreflang="el" data-offer="Αυτή η σελίδα υπάρχει και στα ελληνικά">Ελληνικά</a></li>
+          <li><a href="../ru/" lang="ru" hreflang="ru" data-offer="Эта страница есть и на русском">Русский</a></li>
+          <li><a href="../uk/" lang="uk" hreflang="uk" data-offer="Ця сторінка є також українською">Українська</a></li>
+          <li><a href="../ar/" lang="ar" hreflang="ar" data-offer="هذه الصفحة متاحة أيضًا بالعربية">العربية</a></li>
+          <li><a href="../hi/" lang="hi" hreflang="hi" data-offer="यह पेज हिन्दी में भी उपलब्ध है">हिन्दी</a></li>
+          <li><a href="../zh/" lang="zh-Hans" hreflang="zh" data-offer="本页也有中文版">中文</a></li>
+          <li><a href="../ja/" lang="ja" hreflang="ja" data-offer="このページは日本語でもご覧いただけます">日本語</a></li>
+          <li><a href="../ko/" lang="ko" hreflang="ko" data-offer="이 페이지는 한국어로도 볼 수 있습니다">한국어</a></li>
+        </ul>
+      </details>
+    </div>
+  </nav>
+
+  <div class="wrap hero-grid">
+    <div class="pitch">
+      <h1>Găsește drumul tău.</h1>
+      <p>Trevy este o hartă de drumeție cu înregistrare, care funcționează și acolo unde semnalul nu ajunge. Este gratuită, în întregime.</p>
+      <a class="stripe" data-get="Descarcă Trevy pentru Android" href="#get">În curând pentru Android</a>
+    </div>
+    <div class="phones">
+      <figure class="phone back"><img src="../assets/record.webp" width="720" height="1452" alt="Trevy înregistrează o drumeție pe o hartă topografică cu trasee colorate"></figure>
+      <figure class="phone front"><img src="../assets/round-trip.webp" width="720" height="1609" alt="Un circuit de 10,5 km planificat în Trevy: 3 h 45 min, 428 m urcare și 428 m coborâre" fetchpriority="high"></figure>
+    </div>
+  </div>
+
+  <svg class="ridge" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0,300 L0,252 L150,205 L470,20 L650,160 L818,72 L1170,250 L1440,215 L1440,300Z"/></svg>
+</header>
+
+<main id="main">
+  <div class="hike">
+    <svg class="trail" aria-hidden="true"><path class="bed"/><path class="walked"/></svg>
+
+    <section class="free wrap">
+      <h2>Nimic de semnat.<br>Nimic de plătit.</h2>
+      <i class="wp" aria-hidden="true"></i>
+      <ul>
+        <li>Fără cont</li>
+        <li>Fără reclame</li>
+        <li>Fără versiune cu plată</li>
+        <li>Fără un server Trevy care să-ți vadă drumețiile</li>
+      </ul>
+    </section>
+
+    <section class="route wrap" id="route" aria-label="Funcții">
+      <article class="stop">
+        <div class="words">
+          <h2>Atinge harta. Traseul te urmează.</h2>
+          <p>Atinge două puncte și Trevy le unește pe trasee marcate, chiar pe telefonul tău. Trage de un punct dacă te răzgândești. Marchează o singură dată o pădure închisă și toate rutele o vor ocoli.</p>
+          <p>Niciun plan? Cere un circuit, iar dacă nu-ți place, cere altul.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#0057D9" d="M6 21h48v18H6z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/plan.webp" width="720" height="1528" alt="Planificarea unei rute de 2,1 km în Trevy, cu distanță, timp, urcare și coborâre"></figure></div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>O înregistrare care nu renunță.</h2>
+          <p>Pierzi semnalul, închizi aplicația sau se blochează: tot ce a fost până în acel moment este deja notat, iar o atingere continuă aceeași drumeție.</p>
+          <p>Adaugă fotografii pe drum. Rămân alături de traseu, pe telefonul tău.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#D8232A" d="M22 6h16v16h16v16H38v16H22V38H6V22h16z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/resume.webp" width="720" height="1609" alt="Trevy propune reluarea: ultima înregistrare a fost întreruptă, tot ce a fost până în acel moment este în siguranță"></figure></div>
+      </article>
+
+      <article class="stop">
+        <div class="words">
+          <h2>Privește peisajul, nu telefonul.</h2>
+          <p>Trevy anunță fiecare viraj cu voce tare și spune pe ce traseu intri. Arată urcările rămase și te avertizează când ai ieșit de pe rută.</p>
+          <p>Ți-a ajuns? „Drumul înapoi” te conduce pe unde ai venit.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#F2B200" d="M30 8l24 44H6z"/></svg>
+        <div class="show">
+          <blockquote class="spoken">
+            <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M54 70V40q0-12-12-12H16M32 10L14 28l18 18"/></svg>
+            <p>„Peste 200 de metri, ia-o la stânga, pe traseul <b>albastru</b>.”</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>Cunoaște dealul înainte să-l urci.</h2>
+          <p>Glisează de-a lungul profilului de altitudine și vezi cât de abrupt devine, ce ai sub picioare și cât de grea este partea cea mai grea.</p>
+          <p>Timpii de mers folosesc viteza ta, deci sunt despre tine și nu despre cel care a pictat indicatorul.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><circle cx="30" cy="30" r="20" fill="#0B8A3E"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/trip.webp" width="720" height="1609" alt="O drumeție încheiată în Trevy, cu profilul de altitudine și porțiunile abrupte marcate"></figure></div>
+      </article>
+    </section>
+  </div>
+
+  <section class="offline" id="offline">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2>Ia cu tine o țară întreagă.</h2>
+      <p class="lead">Alege o țară sau o regiune de oriunde din lume și descarc-o prin Wi-Fi. Apoi pornește modul avion. Iată ce funcționează în continuare:</p>
+      <ul class="works">
+        <li>Harta</li><li>Relieful</li><li>Traseele</li><li>Căutarea</li><li>Rutele</li><li>Ghidarea</li>
+      </ul>
+      <p class="aside">Mergi într-un loc mic? Salvează doar zona de pe ecran. Iar un singur comutator oprește complet folosirea datelor mobile.</p>
+    </div>
+  </section>
+
+  <section class="marks">
+    <div class="wrap">
+      <h2>Semnul de pe copac este semnul de pe harta ta.</h2>
+      <p class="lead">Trevy desenează marcajele turistice așa cum sunt pictate, de la simpla bandă albastră la scoica pelerinului. Când un semn nu este cunoscut, nu arată niciunul, în loc să inventeze.</p>
+      <div class="signs" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="more wrap">
+    <h2>Tot în rucsac</h2>
+    <dl>
+      <div><dt>Soare și Noapte</dt><dd>O hartă pentru lumina puternică de la amiază, una în negru adevărat pentru ecrane OLED.</dd></div>
+      <div><dt>Căutare</dt><dd>Vârfuri, sate, izvoare, cabane și coordonate.</dd></div>
+      <div><dt>GPX la intrare și la ieșire</dt><dd>Deschide un fișier direct din altă aplicație sau distribuie-l pe al tău.</dd></div>
+      <div><dt>Turele mele</dt><dd>Dosare, note, fotografii și locuri salvate.</dd></div>
+      <div><dt>Măsoară</dt><dd>Măsoară orice distanță sau suprafață pe hartă.</dd></div>
+      <div><dt>Mile sau kilometri</dt><dd>Și picioare sau metri, până la curbele de nivel.</dd></div>
+    </dl>
+  </section>
+
+  <section class="langs" aria-label="Trevy vorbește 22 de limbi">
+    <p class="wrap">„Începe drumeția”, în toate cele 22 de limbi pe care le vorbește Trevy</p>
+    <div class="belt" aria-hidden="true"><div class="run"></div></div>
+  </section>
+
+  <section class="questions wrap" id="questions">
+    <h2>Înainte să pornești</h2>
+    <div>
+      <details><summary>Care e șmecheria?</summary><p>Nu există. Trevy nu are reclame, versiune cu plată sau cont. Hărțile sunt făcute din date deschise, mai ales OpenStreetMap, iar rutele le găsește telefonul tău.</p></details>
+      <details><summary>Unde ajung drumețiile mele?</summary><p>Nicăieri. Înregistrările, fotografiile și notele rămân pe telefon până când le distribui. Trevy se conectează la internet pentru datele hărții și pentru căutarea în toată lumea, când o ceri.</p></details>
+      <details><summary>Funcționează unde merg eu?</summary><p>Harta acoperă întreaga lume. Câte trasee și marcaje vezi depinde de ce au adăugat voluntarii în OpenStreetMap în zona ta.</p></details>
+      <details><summary>Există o versiune pentru iPhone?</summary><p>Încă nu. Trevy este făcut mai întâi pentru Android.</p></details>
+    </div>
+  </section>
+
+  <section class="get" id="get">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <svg class="mark" viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <h2>Traseul începe aici.</h2>
+      <p data-note="Gratuit pentru Android. Fără cont.">Trevy pentru Android este aproape gata. Îl vei putea descărca de pe această pagină.</p>
+      <a class="stripe" data-get="Descarcă Trevy pentru Android" data-final hidden href="#get">În curând pentru Android</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Datele hărții din capturile de ecran © <a href="https://www.openstreetmap.org/copyright">contribuitorii OpenStreetMap</a>. Curbele de nivel de pe această pagină sunt pantele reale de la Dobogókő, Ungaria, din <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>. Font: <a href="../assets/OFL.txt">Barlow</a>.</p>
+  <button class="cookie-settings" type="button" aria-controls="cookie-consent" aria-expanded="false" hidden>Setări cookie</button>
+</footer>
+
+<section class="cookie-consent" id="cookie-consent" aria-labelledby="cookie-title" hidden>
+  <div class="topo" aria-hidden="true"></div>
+  <h2 id="cookie-title" tabindex="-1">Cookie-uri de analiză</h2>
+  <p>Cu permisiunea ta, folosim cookie-uri Google Analytics ca să vedem cum găsesc și folosesc oamenii acest site. Îți poți schimba alegerea oricând în Setări cookie.</p>
+  <div class="cookie-actions">
+    <button class="cookie-decline" type="button">Refuz</button>
+    <button class="stripe cookie-accept" type="button">Accept analiza</button>
+  </div>
+</section>
+<script src="../main.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!doctype html>
+<!-- Built by site/build.py from site/template.html. Do not edit here. -->
+<html lang="cs" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trevy: bezplatná offline turistická mapa a záznam túr</title>
+<meta name="description" content="Plánujte po značených cestách, zaznamenejte túru a najděte cestu zpět, s celými zeměmi uloženými v telefonu. Zdarma, bez účtu a bez reklam.">
+<link rel="canonical" href="https://trevy.dev/cs/">
+<link rel="alternate" hreflang="id" href="https://trevy.dev/id/">
+<link rel="alternate" hreflang="cs" href="https://trevy.dev/cs/">
+<link rel="alternate" hreflang="de" href="https://trevy.dev/de/">
+<link rel="alternate" hreflang="en" href="https://trevy.dev/">
+<link rel="alternate" hreflang="es" href="https://trevy.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://trevy.dev/fr/">
+<link rel="alternate" hreflang="it" href="https://trevy.dev/it/">
+<link rel="alternate" hreflang="hu" href="https://trevy.dev/hu/">
+<link rel="alternate" hreflang="nl" href="https://trevy.dev/nl/">
+<link rel="alternate" hreflang="pl" href="https://trevy.dev/pl/">
+<link rel="alternate" hreflang="pt" href="https://trevy.dev/pt/">
+<link rel="alternate" hreflang="ro" href="https://trevy.dev/ro/">
+<link rel="alternate" hreflang="sv" href="https://trevy.dev/sv/">
+<link rel="alternate" hreflang="tr" href="https://trevy.dev/tr/">
+<link rel="alternate" hreflang="el" href="https://trevy.dev/el/">
+<link rel="alternate" hreflang="ru" href="https://trevy.dev/ru/">
+<link rel="alternate" hreflang="uk" href="https://trevy.dev/uk/">
+<link rel="alternate" hreflang="ar" href="https://trevy.dev/ar/">
+<link rel="alternate" hreflang="hi" href="https://trevy.dev/hi/">
+<link rel="alternate" hreflang="zh" href="https://trevy.dev/zh/">
+<link rel="alternate" hreflang="ja" href="https://trevy.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://trevy.dev/ko/">
+<link rel="alternate" hreflang="x-default" href="https://trevy.dev/">
+<meta name="theme-color" content="#2E4A39">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://trevy.dev/cs/">
+<meta property="og:title" content="Trevy. Najděte si vlastní cestu.">
+<meta property="og:description" content="Bezplatná turistická mapa se záznamem túr, která funguje bez signálu, účtu i reklam.">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:image" content="https://trevy.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/Barlow-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Přejít k obsahu</a>
+
+<header class="hero" id="top">
+  <div class="topo" aria-hidden="true"></div>
+  <a class="offer" hidden></a>
+
+  <nav class="nav wrap" aria-label="Hlavní nabídka">
+    <a class="brand" href="#top" aria-label="Trevy, začátek stránky">
+      <svg viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <span>trevy</span>
+    </a>
+    <div class="links">
+      <a href="#route">Funkce</a>
+      <a href="#offline">Offline</a>
+      <a href="#questions">Otázky</a>
+      <details class="pick">
+        <summary aria-label="Jazyk: Čeština"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>Čeština</summary>
+        <ul>
+          <li><a href="../id/" lang="id" hreflang="id" data-offer="Halaman ini juga tersedia dalam bahasa Indonesia">Bahasa Indonesia</a></li>
+          <li><a href="../cs/" lang="cs" hreflang="cs" aria-current="page">Čeština</a></li>
+          <li><a href="../de/" lang="de" hreflang="de" data-offer="Diese Seite gibt es auch auf Deutsch">Deutsch</a></li>
+          <li><a href="../" lang="en" hreflang="en" data-offer="This page is also in English">English</a></li>
+          <li><a href="../es/" lang="es" hreflang="es" data-offer="Esta página también está en español">Español</a></li>
+          <li><a href="../fr/" lang="fr" hreflang="fr" data-offer="Cette page existe aussi en français">Français</a></li>
+          <li><a href="../it/" lang="it" hreflang="it" data-offer="Questa pagina è disponibile anche in italiano">Italiano</a></li>
+          <li><a href="../hu/" lang="hu" hreflang="hu" data-offer="Ez az oldal magyarul is elérhető">Magyar</a></li>
+          <li><a href="../nl/" lang="nl" hreflang="nl" data-offer="Deze pagina is er ook in het Nederlands">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" hreflang="pl" data-offer="Ta strona jest też po polsku">Polski</a></li>
+          <li><a href="../pt/" lang="pt-PT" hreflang="pt" data-offer="Esta página também está em português">Português</a></li>
+          <li><a href="../ro/" lang="ro" hreflang="ro" data-offer="Pagina este disponibilă și în română">Română</a></li>
+          <li><a href="../sv/" lang="sv" hreflang="sv" data-offer="Den här sidan finns även på svenska">Svenska</a></li>
+          <li><a href="../tr/" lang="tr" hreflang="tr" data-offer="Bu sayfanın Türkçesi de var">Türkçe</a></li>
+          <li><a href="../el/" lang="el" hreflang="el" data-offer="Αυτή η σελίδα υπάρχει και στα ελληνικά">Ελληνικά</a></li>
+          <li><a href="../ru/" lang="ru" hreflang="ru" data-offer="Эта страница есть и на русском">Русский</a></li>
+          <li><a href="../uk/" lang="uk" hreflang="uk" data-offer="Ця сторінка є також українською">Українська</a></li>
+          <li><a href="../ar/" lang="ar" hreflang="ar" data-offer="هذه الصفحة متاحة أيضًا بالعربية">العربية</a></li>
+          <li><a href="../hi/" lang="hi" hreflang="hi" data-offer="यह पेज हिन्दी में भी उपलब्ध है">हिन्दी</a></li>
+          <li><a href="../zh/" lang="zh-Hans" hreflang="zh" data-offer="本页也有中文版">中文</a></li>
+          <li><a href="../ja/" lang="ja" hreflang="ja" data-offer="このページは日本語でもご覧いただけます">日本語</a></li>
+          <li><a href="../ko/" lang="ko" hreflang="ko" data-offer="이 페이지는 한국어로도 볼 수 있습니다">한국어</a></li>
+        </ul>
+      </details>
+    </div>
+  </nav>
+
+  <div class="wrap hero-grid">
+    <div class="pitch">
+      <h1>Najděte si vlastní cestu.</h1>
+      <p>Trevy je turistická mapa se záznamem túr, která funguje i tam, kde váš signál končí. Je zdarma, úplně celá.</p>
+      <a class="stripe" data-get="Stáhnout Trevy pro Android" href="#get">Již brzy pro Android</a>
+    </div>
+    <div class="phones">
+      <figure class="phone back"><img src="../assets/record.webp" width="720" height="1452" alt="Trevy zaznamenává túru na topografické mapě s barevnými cestami"></figure>
+      <figure class="phone front"><img src="../assets/round-trip.webp" width="720" height="1609" alt="Okruh dlouhý 10,5 km naplánovaný v Trevy: 3 h 45 min, 428 m nahoru a 428 m dolů" fetchpriority="high"></figure>
+    </div>
+  </div>
+
+  <svg class="ridge" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0,300 L0,252 L150,205 L470,20 L650,160 L818,72 L1170,250 L1440,215 L1440,300Z"/></svg>
+</header>
+
+<main id="main">
+  <div class="hike">
+    <svg class="trail" aria-hidden="true"><path class="bed"/><path class="walked"/></svg>
+
+    <section class="free wrap">
+      <h2>Nic k podpisu.<br>Nic k placení.</h2>
+      <i class="wp" aria-hidden="true"></i>
+      <ul>
+        <li>Žádný účet</li>
+        <li>Žádné reklamy</li>
+        <li>Žádná placená verze</li>
+        <li>Žádný server Trevy, který by viděl vaše túry</li>
+      </ul>
+    </section>
+
+    <section class="route wrap" id="route" aria-label="Funkce">
+      <article class="stop">
+        <div class="words">
+          <h2>Dotkněte se mapy. Cesta se přidá.</h2>
+          <p>Klepněte na dva body a Trevy je spojí po značených cestách, přímo ve vašem telefonu. Když si to rozmyslíte, bod přetáhněte. Uzavřený les označte jednou a každá trasa ho obejde.</p>
+          <p>Nemáte žádný plán? Řekněte si o okruh, a když se vám nelíbí, řekněte si o jiný.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#0057D9" d="M6 21h48v18H6z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/plan.webp" width="720" height="1528" alt="Plánování trasy dlouhé 2,1 km v Trevy, se vzdáleností, časem, stoupáním a klesáním"></figure></div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>Záznam, který se nevzdává.</h2>
+          <p>Ztraťte signál, zavřete aplikaci, nechte ji spadnout. Vše do té chvíle je už zapsané a jediným klepnutím pokračujete v téže túře.</p>
+          <p>Cestou přidávejte fotky. Zůstanou u túry, ve vašem telefonu.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#D8232A" d="M22 6h16v16h16v16H38v16H22V38H6V22h16z"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/resume.webp" width="720" height="1609" alt="Trevy nabízí pokračování: poslední záznam byl přerušen, vše do té chvíle je v bezpečí"></figure></div>
+      </article>
+
+      <article class="stop">
+        <div class="words">
+          <h2>Dívejte se na výhled, ne do telefonu.</h2>
+          <p>Trevy hlásí každou odbočku nahlas a řekne, na jakou značku odbočit. Ukazuje stoupání, která vás ještě čekají, a upozorní vás, když sejdete z trasy.</p>
+          <p>Máte dost? „Cesta zpět“ vás dovede tudy, kudy jste přišli.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><path fill="#F2B200" d="M30 8l24 44H6z"/></svg>
+        <div class="show">
+          <blockquote class="spoken">
+            <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M54 70V40q0-12-12-12H16M32 10L14 28l18 18"/></svg>
+            <p>„Za 200 metrů odbočte vlevo, na <b>modrou</b> značku.“</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <article class="stop flip">
+        <div class="words">
+          <h2>Poznejte kopec, než na něj vylezete.</h2>
+          <p>Přejeďte prstem po výškovém profilu a uvidíte, jak bude strmo, co budete mít pod nohama a jak těžký je nejtěžší úsek.</p>
+          <p>Časy vycházejí z vašeho vlastního tempa, takže jsou o vás, a ne o tom, kdo maloval rozcestník.</p>
+        </div>
+        <svg class="blaze" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#fff"/><circle cx="30" cy="30" r="20" fill="#0B8A3E"/></svg>
+        <div class="show"><figure class="phone"><img loading="lazy" src="../assets/trip.webp" width="720" height="1609" alt="Dokončená túra v Trevy s výškovým profilem a vyznačenými strmými úseky"></figure></div>
+      </article>
+    </section>
+  </div>
+
+  <section class="offline" id="offline">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2>Sbalte si celou zemi.</h2>
+      <p class="lead">Vyberte zemi nebo oblast kdekoli na světě a stáhněte ji přes Wi-Fi. Pak zapněte režim letadlo. Tohle všechno funguje dál:</p>
+      <ul class="works">
+        <li>Mapa</li><li>Terén</li><li>Cesty</li><li>Hledání</li><li>Plánování</li><li>Navádění</li>
+      </ul>
+      <p class="aside">Jedete jen na malé místo? Uložte si pouze oblast na obrazovce. A jediným přepínačem zakážete Trevy mobilní data úplně.</p>
+    </div>
+  </section>
+
+  <section class="marks">
+    <div class="wrap">
+      <h2>Značka na stromě je značka na vaší mapě.</h2>
+      <p class="lead">Trevy kreslí turistické značky tak, jak jsou namalované, od prostého modrého pásu po poutnickou mušli. Když značku nezná, raději neukáže žádnou, než aby si ji vymýšlel.</p>
+      <div class="signs" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="more wrap">
+    <h2>V batohu je i tohle</h2>
+    <dl>
+      <div><dt>Slunce a Noc</dt><dd>Jedna mapa do poledního jasu, druhá v pravé černé pro OLED displeje.</dd></div>
+      <div><dt>Hledání</dt><dd>Vrcholy, vesnice, prameny, chaty a souřadnice.</dd></div>
+      <div><dt>GPX tam i zpět</dt><dd>Otevřete soubor přímo z jiné aplikace nebo sdílejte vlastní.</dd></div>
+      <div><dt>Moje túry</dt><dd>Složky, poznámky, fotky a uložená místa.</dd></div>
+      <div><dt>Měření</dt><dd>Změřte na mapě jakoukoli vzdálenost nebo plochu.</dd></div>
+      <div><dt>Míle nebo kilometry</dt><dd>Také stopy nebo metry, až po vrstevnice.</dd></div>
+    </dl>
+  </section>
+
+  <section class="langs" aria-label="Trevy mluví 22 jazyky">
+    <p class="wrap">„Začít túru“ ve všech 22 jazycích, kterými Trevy mluví</p>
+    <div class="belt" aria-hidden="true"><div class="run"></div></div>
+  </section>
+
+  <section class="questions wrap" id="questions">
+    <h2>Než vyrazíte</h2>
+    <div>
+      <details><summary>V čem je háček?</summary><p>Žádný není. Trevy nemá reklamy, placenou verzi ani účty. Mapy vznikají z otevřených dat, hlavně z OpenStreetMap, a trasy hledá váš telefon.</p></details>
+      <details><summary>Kam se dostanou moje túry?</summary><p>Nikam. Záznamy, fotky a poznámky zůstávají v telefonu, dokud je nesdílíte. Trevy se připojuje k internetu kvůli mapovým datům a kvůli celosvětovému hledání, když o něj požádáte.</p></details>
+      <details><summary>Funguje to tam, kam chodím já?</summary><p>Mapa pokrývá celý svět. Kolik cest a značek uvidíte, záleží na tom, co dobrovolníci ve vašem okolí přidali do OpenStreetMap.</p></details>
+      <details><summary>Existuje verze pro iPhone?</summary><p>Zatím ne. Trevy vzniká nejdříve pro Android.</p></details>
+    </div>
+  </section>
+
+  <section class="get" id="get">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <svg class="mark" viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
+      <h2>Cesta začíná tady.</h2>
+      <p data-note="Zdarma pro Android. Účet není potřeba.">Trevy pro Android je téměř hotový. Ke stažení bude na této stránce.</p>
+      <a class="stripe" data-get="Stáhnout Trevy pro Android" data-final hidden href="#get">Již brzy pro Android</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Mapová data na snímcích obrazovky © <a href="https://www.openstreetmap.org/copyright">přispěvatelé OpenStreetMap</a>. Vrstevnice na této stránce jsou skutečné svahy Dobogókő v Maďarsku, z dat <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>. Písmo: <a href="../assets/OFL.txt">Barlow</a>.</p>
+  <button class="cookie-settings" type="button" aria-controls="cookie-consent" aria-expanded="false" hidden>Nastavení cookies</button>
+</footer>
+
+<section class="cookie-consent" id="cookie-consent" aria-labelledby="cookie-title" hidden>
+  <div class="topo" aria-hidden="true"></div>
+  <h2 id="cookie-title" tabindex="-1">Analytické cookies</h2>
+  <p>S vaším svolením používáme cookies služby Google Analytics, abychom viděli, jak lidé tento web nacházejí a používají. Svou volbu můžete kdykoli změnit v Nastavení cookies.</p>
+  <div class="cookie-actions">
+    <button class="cookie-decline" type="button">Odmítnout</button>
+    <button class="stripe cookie-accept" type="button">Povolit analytiku</button>
+  </div>
+</section>
+<script src="../main.js"></script>
+</body>
+</html>

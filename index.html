@@ -1,16 +1,41 @@
 <!doctype html>
-<html lang="en">
+<!-- Built by site/build.py from site/template.html. Do not edit here. -->
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trevy: free offline hiking map and tracker</title>
 <meta name="description" content="Plan along marked trails, record your hike and find your way back, with whole countries saved on your phone. Free, with no account and no ads.">
 <link rel="canonical" href="https://trevy.dev/">
+<link rel="alternate" hreflang="id" href="https://trevy.dev/id/">
+<link rel="alternate" hreflang="cs" href="https://trevy.dev/cs/">
+<link rel="alternate" hreflang="de" href="https://trevy.dev/de/">
+<link rel="alternate" hreflang="en" href="https://trevy.dev/">
+<link rel="alternate" hreflang="es" href="https://trevy.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://trevy.dev/fr/">
+<link rel="alternate" hreflang="it" href="https://trevy.dev/it/">
+<link rel="alternate" hreflang="hu" href="https://trevy.dev/hu/">
+<link rel="alternate" hreflang="nl" href="https://trevy.dev/nl/">
+<link rel="alternate" hreflang="pl" href="https://trevy.dev/pl/">
+<link rel="alternate" hreflang="pt" href="https://trevy.dev/pt/">
+<link rel="alternate" hreflang="ro" href="https://trevy.dev/ro/">
+<link rel="alternate" hreflang="sv" href="https://trevy.dev/sv/">
+<link rel="alternate" hreflang="tr" href="https://trevy.dev/tr/">
+<link rel="alternate" hreflang="el" href="https://trevy.dev/el/">
+<link rel="alternate" hreflang="ru" href="https://trevy.dev/ru/">
+<link rel="alternate" hreflang="uk" href="https://trevy.dev/uk/">
+<link rel="alternate" hreflang="ar" href="https://trevy.dev/ar/">
+<link rel="alternate" hreflang="hi" href="https://trevy.dev/hi/">
+<link rel="alternate" hreflang="zh" href="https://trevy.dev/zh/">
+<link rel="alternate" hreflang="ja" href="https://trevy.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://trevy.dev/ko/">
+<link rel="alternate" hreflang="x-default" href="https://trevy.dev/">
 <meta name="theme-color" content="#2E4A39">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://trevy.dev/">
 <meta property="og:title" content="Trevy. Find your own way.">
 <meta property="og:description" content="A free hiking map and tracker that works without signal, an account or ads.">
+<meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://trevy.dev/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,6 +50,7 @@
 
 <header class="hero" id="top">
   <div class="topo" aria-hidden="true"></div>
+  <a class="offer" hidden></a>
 
   <nav class="nav wrap" aria-label="Main">
     <a class="brand" href="#top" aria-label="Trevy, top of page">
@@ -35,6 +61,33 @@
       <a href="#route">Features</a>
       <a href="#offline">Offline</a>
       <a href="#questions">Questions</a>
+      <details class="pick">
+        <summary aria-label="Language: English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>English</summary>
+        <ul>
+          <li><a href="id/" lang="id" hreflang="id" data-offer="Halaman ini juga tersedia dalam bahasa Indonesia">Bahasa Indonesia</a></li>
+          <li><a href="cs/" lang="cs" hreflang="cs" data-offer="Tato stránka je i v češtině">Čeština</a></li>
+          <li><a href="de/" lang="de" hreflang="de" data-offer="Diese Seite gibt es auch auf Deutsch">Deutsch</a></li>
+          <li><a href="./" lang="en" hreflang="en" aria-current="page">English</a></li>
+          <li><a href="es/" lang="es" hreflang="es" data-offer="Esta página también está en español">Español</a></li>
+          <li><a href="fr/" lang="fr" hreflang="fr" data-offer="Cette page existe aussi en français">Français</a></li>
+          <li><a href="it/" lang="it" hreflang="it" data-offer="Questa pagina è disponibile anche in italiano">Italiano</a></li>
+          <li><a href="hu/" lang="hu" hreflang="hu" data-offer="Ez az oldal magyarul is elérhető">Magyar</a></li>
+          <li><a href="nl/" lang="nl" hreflang="nl" data-offer="Deze pagina is er ook in het Nederlands">Nederlands</a></li>
+          <li><a href="pl/" lang="pl" hreflang="pl" data-offer="Ta strona jest też po polsku">Polski</a></li>
+          <li><a href="pt/" lang="pt-PT" hreflang="pt" data-offer="Esta página também está em português">Português</a></li>
+          <li><a href="ro/" lang="ro" hreflang="ro" data-offer="Pagina este disponibilă și în română">Română</a></li>
+          <li><a href="sv/" lang="sv" hreflang="sv" data-offer="Den här sidan finns även på svenska">Svenska</a></li>
+          <li><a href="tr/" lang="tr" hreflang="tr" data-offer="Bu sayfanın Türkçesi de var">Türkçe</a></li>
+          <li><a href="el/" lang="el" hreflang="el" data-offer="Αυτή η σελίδα υπάρχει και στα ελληνικά">Ελληνικά</a></li>
+          <li><a href="ru/" lang="ru" hreflang="ru" data-offer="Эта страница есть и на русском">Русский</a></li>
+          <li><a href="uk/" lang="uk" hreflang="uk" data-offer="Ця сторінка є також українською">Українська</a></li>
+          <li><a href="ar/" lang="ar" hreflang="ar" data-offer="هذه الصفحة متاحة أيضًا بالعربية">العربية</a></li>
+          <li><a href="hi/" lang="hi" hreflang="hi" data-offer="यह पेज हिन्दी में भी उपलब्ध है">हिन्दी</a></li>
+          <li><a href="zh/" lang="zh-Hans" hreflang="zh" data-offer="本页也有中文版">中文</a></li>
+          <li><a href="ja/" lang="ja" hreflang="ja" data-offer="このページは日本語でもご覧いただけます">日本語</a></li>
+          <li><a href="ko/" lang="ko" hreflang="ko" data-offer="이 페이지는 한국어로도 볼 수 있습니다">한국어</a></li>
+        </ul>
+      </details>
     </div>
   </nav>
 
@@ -42,7 +95,7 @@
     <div class="pitch">
       <h1>Find your own way.</h1>
       <p>Trevy is a hiking map and tracker that keeps working where your signal doesn’t. It is free, all of it.</p>
-      <a class="stripe" data-get href="#get">Coming soon to Android</a>
+      <a class="stripe" data-get="Get Trevy for Android" href="#get">Coming soon to Android</a>
     </div>
     <div class="phones">
       <figure class="phone back"><img src="assets/record.webp" width="720" height="1452" alt="Trevy recording a hike on a topographic map with coloured trails"></figure>
@@ -168,8 +221,8 @@
     <div class="wrap">
       <svg class="mark" viewBox="33 70 174 100" aria-hidden="true"><path d="M38,149 L92,75 L122,117 L150,91 L202,149"/><path class="t" d="M119,110 C105,117 104,124 114,131 C124,138 131,144 127,151 C123,158 111,160 100,165"/></svg>
       <h2>The trail starts here.</h2>
-      <p data-note>Trevy for Android is almost ready. The download will be on this page.</p>
-      <a class="stripe" data-get data-final hidden href="#get">Coming soon to Android</a>
+      <p data-note="Free for Android. No account needed.">Trevy for Android is almost ready. The download will be on this page.</p>
+      <a class="stripe" data-get="Get Trevy for Android" data-final hidden href="#get">Coming soon to Android</a>
     </div>
   </section>
 </main>
